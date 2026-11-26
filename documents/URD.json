@@ -2,14 +2,14 @@
   "id": "URD",
   "guid": "31350325-e563-4144-8b42-d6195fa74867",
   "name": "URD",
-  "lastId": 218,
+  "lastId": 220,
   "createdOn": "2026-11-05T17:02:30.323Z",
   "createdBy": {
     "name": "Bre",
     "email": "a@mgail.com",
     "company": "a"
   },
-  "lastChangedOn": "2026-11-10T21:47:26.906Z",
+  "lastChangedOn": "2026-11-26T17:29:09.182Z",
   "lastChangedBy": {
     "name": "Bre",
     "email": "a@mgail.com",
@@ -19,7 +19,7 @@
     {
       "id": "2",
       "guid": "05edb9cc-de45-4563-bf01-c5b625891ce6",
-      "text": "<p><strong><span style=\"color:black;\">Revision History</span></strong></p><table><tbody><tr><td style=\"width:108.0pt;\"><p><strong><span>Name</span></strong></p></td><td style=\"width:77.25pt;\"><p><strong><span>Date</span></strong></p></td><td style=\"width:228.75pt;\"><p><strong><span>Reason For Changes</span></strong></p></td><td style=\"width:79.5pt;\"><p><strong><span>Version</span></strong></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added use case table for Create New Volunteer</span></p></td><td style=\"width:79.5pt;\"><p><span>0.1</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayll</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Filled out section 2.2 for potential actors</span></p></td><td style=\"width:79.5pt;\"><p><span>0.2</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Filled out section 2.3.1 Use Case List</span></p></td><td style=\"width:79.5pt;\"><p><span>0.3</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayall</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added use case table for Approve New Volunteer</span></p></td><td style=\"width:79.5pt;\"><p><span>0.4</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Filled out section 2.1</span></p></td><td style=\"width:79.5pt;\"><p><span>0.5</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added and completed use case table “UC-7 Generate Daily Report” in section 2.3.1</span></p></td><td style=\"width:79.5pt;\"><p><span>0.6</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Fixed a mix-up between Actor and User Class</span></p></td><td style=\"width:79.5pt;\"><p><span>0.7</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Revised Use Case 3</span></p></td><td style=\"width:79.5pt;\"><p><span>0.8</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added System Model with glyph descriptions</span></p></td><td style=\"width:79.5pt;\"><p><span>0.9</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayall</span></p></td><td style=\"width:77.25pt;\"><p><span>19/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Defined document conventions in section 2.2</span></p></td><td style=\"width:79.5pt;\"><p><span>0.10</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>19/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Vaguely Filled out section 1, 1.1, 2.5, 2.6</span></p></td><td style=\"width:79.5pt;\"><p><span>0.11</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayall</span></p></td><td style=\"width:77.25pt;\"><p><span>19/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Completed section 1.1 and imported document into ReqView</span></p></td><td style=\"width:79.5pt;\"><p><span>1.0</span></p></td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">01/11/2026</td><td style=\"width:228.75pt;\">Separated tables into multiple objects to better support traceability&nbsp;</td><td style=\"width:79.5pt;\">1.1</td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">09/11/2026</td><td style=\"width:228.75pt;\">Added a \"TBD\" status attribute to objects. this was done to support trackability and document completeness.<br></td><td style=\"width:79.5pt;\">1.2</td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">10/11/2026</td><td style=\"width:228.75pt;\">Wrote Data dictionary&nbsp;</td><td style=\"width:79.5pt;\">1.3.1</td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">10/11/2026</td><td style=\"width:228.75pt;\">Reformatted tables&nbsp;</td><td style=\"width:79.5pt;\">1.3.2</td></tr><tr><td style=\"width:108.0pt;\">Kyle Rougeau</td><td style=\"width:77.25pt;\">10/11/2026</td><td style=\"width:228.75pt;\">Added Data Model and View Mock-Ups</td><td style=\"width:79.5pt;\">1.3.3</td></tr></tbody></table>",
+      "text": "<p><strong><span style=\"color:black;\">Revision History</span></strong></p><table><thead><tr><th><br></th><th><br></th><th><br></th><th><br></th></tr></thead><tbody><tr><td style=\"width:108.0pt;\"><p><strong><span>Name</span></strong></p></td><td style=\"width:77.25pt;\"><p><strong><span>Date</span></strong></p></td><td style=\"width:228.75pt;\"><p><strong><span>Reason For Changes</span></strong></p></td><td style=\"width:79.5pt;\"><p><strong><span>Version</span></strong></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added use case table for Create New Volunteer</span></p></td><td style=\"width:79.5pt;\"><p><span>0.1</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayll</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Filled out section 2.2 for potential actors</span></p></td><td style=\"width:79.5pt;\"><p><span>0.2</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Filled out section 2.3.1 Use Case List</span></p></td><td style=\"width:79.5pt;\"><p><span>0.3</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayall</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added use case table for Approve New Volunteer</span></p></td><td style=\"width:79.5pt;\"><p><span>0.4</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Filled out section 2.1</span></p></td><td style=\"width:79.5pt;\"><p><span>0.5</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added and completed use case table “UC-7 Generate Daily Report” in section 2.3.1</span></p></td><td style=\"width:79.5pt;\"><p><span>0.6</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Fixed a mix-up between Actor and User Class</span></p></td><td style=\"width:79.5pt;\"><p><span>0.7</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Revised Use Case 3</span></p></td><td style=\"width:79.5pt;\"><p><span>0.8</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added System Model with glyph descriptions</span></p></td><td style=\"width:79.5pt;\"><p><span>0.9</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayall</span></p></td><td style=\"width:77.25pt;\"><p><span>19/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Defined document conventions in section 2.2</span></p></td><td style=\"width:79.5pt;\"><p><span>0.10</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>19/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Vaguely Filled out section 1, 1.1, 2.5, 2.6</span></p></td><td style=\"width:79.5pt;\"><p><span>0.11</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayall</span></p></td><td style=\"width:77.25pt;\"><p><span>19/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Completed section 1.1 and imported document into ReqView</span></p></td><td style=\"width:79.5pt;\"><p><span>1.0</span></p></td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">01/11/2026</td><td style=\"width:228.75pt;\">Separated tables into multiple objects to better support traceability&nbsp;</td><td style=\"width:79.5pt;\">1.1</td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">09/11/2026</td><td style=\"width:228.75pt;\">Added a \"TBD\" status attribute to objects. this was done to support trackability and document completeness.<br></td><td style=\"width:79.5pt;\">1.2</td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">10/11/2026</td><td style=\"width:228.75pt;\">Wrote Data dictionary&nbsp;</td><td style=\"width:79.5pt;\">1.3.1</td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">10/11/2026</td><td style=\"width:228.75pt;\">Reformatted tables&nbsp;</td><td style=\"width:79.5pt;\">1.3.2</td></tr><tr><td style=\"width:108.0pt;\">Kyle Rougeau</td><td style=\"width:77.25pt;\">10/11/2026</td><td style=\"width:228.75pt;\">Added Data Model and View Mock-Ups</td><td style=\"width:79.5pt;\">1.3.3</td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">26/11/2026</td><td style=\"width:228.75pt;\">Completed all TBD sections&nbsp;</td><td style=\"width:79.5pt;\">1.3.4</td></tr></tbody></table>",
       "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
       "history": [
         {
@@ -98,6 +98,17 @@
             "name": "Bre"
           },
           "changedOn": "2026-11-10T21:47:26.906Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<p><strong><span style=\"color:black;\">Revision History</span></strong></p><table><tbody><tr><td style=\"width:108.0pt;\"><p><strong><span>Name</span></strong></p></td><td style=\"width:77.25pt;\"><p><strong><span>Date</span></strong></p></td><td style=\"width:228.75pt;\"><p><strong><span>Reason For Changes</span></strong></p></td><td style=\"width:79.5pt;\"><p><strong><span>Version</span></strong></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added use case table for Create New Volunteer</span></p></td><td style=\"width:79.5pt;\"><p><span>0.1</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayll</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Filled out section 2.2 for potential actors</span></p></td><td style=\"width:79.5pt;\"><p><span>0.2</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Filled out section 2.3.1 Use Case List</span></p></td><td style=\"width:79.5pt;\"><p><span>0.3</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayall</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added use case table for Approve New Volunteer</span></p></td><td style=\"width:79.5pt;\"><p><span>0.4</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Filled out section 2.1</span></p></td><td style=\"width:79.5pt;\"><p><span>0.5</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added and completed use case table “UC-7 Generate Daily Report” in section 2.3.1</span></p></td><td style=\"width:79.5pt;\"><p><span>0.6</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Fixed a mix-up between Actor and User Class</span></p></td><td style=\"width:79.5pt;\"><p><span>0.7</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Revised Use Case 3</span></p></td><td style=\"width:79.5pt;\"><p><span>0.8</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Kyle Rougeau</span></p></td><td style=\"width:77.25pt;\"><p><span>18/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Added System Model with glyph descriptions</span></p></td><td style=\"width:79.5pt;\"><p><span>0.9</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayall</span></p></td><td style=\"width:77.25pt;\"><p><span>19/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Defined document conventions in section 2.2</span></p></td><td style=\"width:79.5pt;\"><p><span>0.10</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Jay Erickson</span></p></td><td style=\"width:77.25pt;\"><p><span>19/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Vaguely Filled out section 1, 1.1, 2.5, 2.6</span></p></td><td style=\"width:79.5pt;\"><p><span>0.11</span></p></td></tr><tr><td style=\"width:108.0pt;\"><p><span>Bre Mayall</span></p></td><td style=\"width:77.25pt;\"><p><span>19/10/2026</span></p></td><td style=\"width:228.75pt;\"><p><span>Completed section 1.1 and imported document into ReqView</span></p></td><td style=\"width:79.5pt;\"><p><span>1.0</span></p></td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">01/11/2026</td><td style=\"width:228.75pt;\">Separated tables into multiple objects to better support traceability&nbsp;</td><td style=\"width:79.5pt;\">1.1</td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">09/11/2026</td><td style=\"width:228.75pt;\">Added a \"TBD\" status attribute to objects. this was done to support trackability and document completeness.<br></td><td style=\"width:79.5pt;\">1.2</td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">10/11/2026</td><td style=\"width:228.75pt;\">Wrote Data dictionary&nbsp;</td><td style=\"width:79.5pt;\">1.3.1</td></tr><tr><td style=\"width:108.0pt;\">Bre Mayall</td><td style=\"width:77.25pt;\">10/11/2026</td><td style=\"width:228.75pt;\">Reformatted tables&nbsp;</td><td style=\"width:79.5pt;\">1.3.2</td></tr><tr><td style=\"width:108.0pt;\">Kyle Rougeau</td><td style=\"width:77.25pt;\">10/11/2026</td><td style=\"width:228.75pt;\">Added Data Model and View Mock-Ups</td><td style=\"width:79.5pt;\">1.3.3</td></tr></tbody></table>"
+          },
+          "changedBy": {
+            "company": "a",
+            "email": "a@mgail.com",
+            "name": "Bre"
+          },
+          "changedOn": "2026-11-26T17:29:09.182Z"
         }
       ]
     },
@@ -523,7 +534,7 @@
             {
               "id": "15",
               "guid": "97d525bb-3e2e-4b1c-94d6-768bad500bf8",
-              "text": "<p>Please refer to the linked vision and scope document</p>",
+              "text": "<p>Information regarding project scope is available in the Vison and Scope document</p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
               "links": {
                 "reference": [
@@ -566,6 +577,17 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>Please refer to the linked vision and scope document</p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:22:41.307Z"
                 }
               ]
             }
@@ -598,6 +620,67 @@
                 "name": "Bre"
               },
               "changedOn": "2026-11-10T21:47:26.906Z"
+            }
+          ],
+          "children": [
+            {
+              "id": "220",
+              "guid": "ecbf0e50-f3af-4d61-9e19-062113b8fcb6",
+              "text": "<p>ViSc: Vision and Scope Document</p>",
+              "links": {
+                "reference": [
+                  "ViSc-1"
+                ]
+              },
+              "history": [
+                {
+                  "affectedNodeId": "16",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:25:33.740Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:25:33.740Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>Vision and Scope Document</p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:25:47.765Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "ViSc-1"
+                    ],
+                    "type": "reference"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:26:07.660Z"
+                }
+              ]
             }
           ]
         }
@@ -2724,8 +2807,7 @@
                 {
                   "id": "118",
                   "guid": "d8bb6f1a-4a23-4933-a682-4af0d701deb0",
-                  "text": "<p>Business Rules:</p><p>TBD When business rules are understood.</p>",
-                  "TBD": "TBD",
+                  "text": "<p>Business Rules:</p><p>New volunteers must pass a police backround check, and have their required education verified before being allowed to volunteer&nbsp;</p>",
                   "history": [
                     {
                       "affectedNodeId": "27",
@@ -2781,6 +2863,28 @@
                         "name": "Bre"
                       },
                       "changedOn": "2026-11-10T15:32:15.604Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Business Rules:</p><p>TBD When business rules are understood.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:05:39.869Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "TBD": "TBD"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:05:43.373Z"
                     }
                   ]
                 },
@@ -4124,8 +4228,7 @@
                 {
                   "id": "157",
                   "guid": "54f636a8-57cf-4df6-9e36-00fd5239b65e",
-                  "text": "<p>Business Rules:</p><p>TBD</p>",
-                  "TBD": "TBD",
+                  "text": "<p>Business Rules:</p><p>No business rules specified in conversations applicable to generating a daily report.</p>",
                   "history": [
                     {
                       "affectedNodeId": "29",
@@ -4170,6 +4273,28 @@
                         "name": "Bre"
                       },
                       "changedOn": "2026-11-10T15:36:51.129Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Business Rules:</p><p>TBD</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:07:00.726Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "TBD": "TBD"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:07:08.805Z"
                     }
                   ]
                 },
@@ -4216,8 +4341,7 @@
                 {
                   "id": "159",
                   "guid": "1c765962-de93-4fda-84da-959a38ab6c60",
-                  "text": "<p>Other Information:</p><p>None (TBD?)</p>",
-                  "TBD": "TBD",
+                  "text": "<p>Other Information:</p><p>None&nbsp;</p>",
                   "history": [
                     {
                       "affectedNodeId": "29",
@@ -4262,6 +4386,28 @@
                         "name": "Bre"
                       },
                       "changedOn": "2026-11-10T15:36:58.731Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Other Information:</p><p>None (TBD?)</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:07:13.304Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "TBD": "TBD"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:07:16.259Z"
                     }
                   ]
                 }
@@ -4395,9 +4541,9 @@
             {
               "id": "33",
               "guid": "2f428ac0-d3d7-42b4-981d-9060d4fe3c7e",
-              "text": "<p><span>TBD when more information is known about the hardware platform, geographical locations, and organizations related to the system.</span></p>",
+              "text": "<p><span>platform information and geographical location are not considered in this release</span></p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
-              "TBD": "TBD",
+              "TBD": "NIC",
               "history": [
                 {
                   "affectedNodeId": "32",
@@ -4431,6 +4577,50 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p><span>TBD when more information is known about the hardware platform, geographical locations, and organizations related to the system.</span></p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T16:59:38.729Z"
+                },
+                {
+                  "attributesChanged": {
+                    "TBD": "TBD"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T16:59:58.329Z"
+                },
+                {
+                  "attributesChanged": {
+                    "TBD": "future release"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:00:04.322Z"
+                },
+                {
+                  "attributesChanged": {
+                    "TBD": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:00:08.285Z"
                 }
               ]
             }
@@ -4466,48 +4656,6 @@
             }
           ],
           "children": [
-            {
-              "id": "35",
-              "guid": "48586914-d60e-40ec-8230-971f5cb388e1",
-              "text": "<p><span>TBD more information is to be added later.</span></p>",
-              "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
-              "TBD": "TBD",
-              "history": [
-                {
-                  "affectedNodeId": "34",
-                  "changedBy": {
-                    "company": "a",
-                    "email": "a@mgail.com",
-                    "name": "Bre"
-                  },
-                  "changedOn": "2026-11-05T17:02:30.323Z",
-                  "docId": "URD",
-                  "structureAction": "Create"
-                },
-                {
-                  "attributesChanged": {
-                    "TBD": null
-                  },
-                  "changedBy": {
-                    "company": "a",
-                    "email": "a@mgail.com",
-                    "name": "Bre"
-                  },
-                  "changedOn": "2026-11-09T16:59:41.416Z"
-                },
-                {
-                  "attributesChanged": {
-                    "ForeignID": "URD-35"
-                  },
-                  "changedBy": {
-                    "company": "a",
-                    "email": "a@mgail.com",
-                    "name": "Bre"
-                  },
-                  "changedOn": "2026-11-10T21:47:26.906Z"
-                }
-              ]
-            },
             {
               "id": "36",
               "guid": "a18de772-ee98-4d29-b355-bdb01fff9ed6",
@@ -5465,8 +5613,7 @@
                 {
                   "id": "165",
                   "guid": "4360bfa4-956e-49bf-92a1-e6d0fd371810",
-                  "text": "<p>Interested case types: list, zero or more. Case type list TBD.</p>",
-                  "TBD": "TBD",
+                  "text": "<p>\"Interested in\" case types:&nbsp;</p><p>General assistance, Coaching, transportation, Friendly Visit, social Recreation, Grocery delivery.</p>",
                   "history": [
                     {
                       "affectedNodeId": "57",
@@ -5500,6 +5647,39 @@
                         "name": "Bre"
                       },
                       "changedOn": "2026-11-10T15:22:59.563Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Interested case types: list, zero or more. Case type list TBD.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:19:35.624Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>\"Interested in\" case types:&nbsp;</p><p><br></p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:19:46.486Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "TBD": "TBD"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:19:48.956Z"
                     }
                   ]
                 },
@@ -5676,7 +5856,7 @@
                 {
                   "id": "171",
                   "guid": "c9a485c4-8bdc-42f3-97bf-593aa7f2db6a",
-                  "text": "<p>Case ID: text, 10 characters. Unique, system-generated.</p>",
+                  "text": "<p>Case ID:&nbsp;</p><p>text, 10 characters. Unique, system-generated.</p>",
                   "history": [
                     {
                       "affectedNodeId": "170",
@@ -5699,13 +5879,24 @@
                         "name": "Bre"
                       },
                       "changedOn": "2026-11-10T07:42:56.047Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Case ID: text, 10 characters. Unique, system-generated.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:07:55.870Z"
                     }
                   ]
                 },
                 {
                   "id": "172",
                   "guid": "1fdfcc4e-087a-401b-bd4e-4a452eadc6a1",
-                  "text": "<p>Senior name / contact: text, up to 100 characters. Required.</p>",
+                  "text": "<p>Senior name / contact:</p><p>text, up to 100 characters. Required.</p>",
                   "history": [
                     {
                       "affectedNodeId": "170",
@@ -5728,14 +5919,35 @@
                         "name": "Bre"
                       },
                       "changedOn": "2026-11-10T07:42:59.919Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Senior name / contact: text, up to 100 characters. Required.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:08:02.817Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Senior name / contact:</p><p>&nbsp;text, up to 100 characters. Required.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:18:01.385Z"
                     }
                   ]
                 },
                 {
                   "id": "176",
                   "guid": "01d839b3-2a5b-4c4f-856e-5379aaba14e0",
-                  "text": "<p>Case type: enumeration. Values TBD.</p>",
-                  "TBD": "TBD",
+                  "text": "<p>Case type:&nbsp;</p><p>General assistance, Coaching, transportation, Friendly Visit, social Recreation, Grocery delivery.</p>",
                   "history": [
                     {
                       "affectedNodeId": "170",
@@ -5769,13 +5981,57 @@
                         "name": "Bre"
                       },
                       "changedOn": "2026-11-10T15:22:47.524Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Case type: enumeration. Values TBD.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:08:13.290Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Case type:&nbsp;</p><p>enumeration. Values TBD.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:17:35.903Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "TBD": "TBD"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:17:40.585Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Case type:&nbsp;</p><p>General assistance, Coaching, transportation, Friendly Visit, social Recreation, Grocery delivery&nbsp;</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:17:49.084Z"
                     }
                   ]
                 },
                 {
                   "id": "175",
                   "guid": "472107ca-23d5-4580-a7fe-028ed9b4f2c0",
-                  "text": "<p>Health issues: text, up to 500 characters. Optional; added via UC-6.</p>",
+                  "text": "<p>Health issues:&nbsp;</p><p>text, up to 500 characters. Optional; added via UC-6.</p>",
                   "history": [
                     {
                       "affectedNodeId": "170",
@@ -5798,13 +6054,24 @@
                         "name": "Bre"
                       },
                       "changedOn": "2026-11-10T07:43:06.668Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Health issues: text, up to 500 characters. Optional; added via UC-6.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:08:21.588Z"
                     }
                   ]
                 },
                 {
                   "id": "174",
                   "guid": "03155522-7dea-4a62-898c-b29a5c9e9b0b",
-                  "text": "<p>Date reported: DD/MM/YYYY. Cannot be in the future.</p>",
+                  "text": "<p>Date reported:</p><p>DD/MM/YYYY. Cannot be in the future.</p>",
                   "history": [
                     {
                       "affectedNodeId": "170",
@@ -5827,14 +6094,35 @@
                         "name": "Bre"
                       },
                       "changedOn": "2026-11-10T07:43:09.855Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Date reported: DD/MM/YYYY. Cannot be in the future.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:08:24.919Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Date reported:</p><p>&nbsp;DD/MM/YYYY. Cannot be in the future.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:17:57.317Z"
                     }
                   ]
                 },
                 {
                   "id": "173",
                   "guid": "38945060-32e0-40b2-a828-6fba72ed88e5",
-                  "text": "<p>Case status: Unassigned, Pending acceptance or Assigned. Closed TBD.</p>",
-                  "TBD": "TBD",
+                  "text": "<p>Case status:&nbsp;</p><p>Unassigned, Pending acceptance or Assigned. Closed</p>",
                   "history": [
                     {
                       "affectedNodeId": "170",
@@ -5868,6 +6156,39 @@
                         "name": "Bre"
                       },
                       "changedOn": "2026-11-10T15:22:43.366Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Case status: Unassigned, Pending acceptance or Assigned. Closed TBD.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:10:24.606Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Case status:&nbsp;</p><p>Unassigned, Pending acceptance or Assigned. Closed TBD.</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:10:29.868Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "TBD": "TBD"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:10:32.756Z"
                     }
                   ]
                 }
@@ -7414,7 +7735,7 @@
         {
           "id": "84",
           "guid": "7f9bae3c-0bc3-4c75-badc-56d67bb3981e",
-          "text": "<p><em><span style=\"color:black;\">&lt;Internationalization and localization requirements ensure that the product will be suitable for use in nations, cultures, and geographic locations other than those in which it was created. Such requirements might address differences in: currency; formatting of dates, numbers, addresses, and telephone numbers; language, including national spelling conventions within the same language (such as American versus British English), symbols used, and character sets; given name and family name order; time zones; international regulations and laws; cultural and political issues; paper sizes used; weights and measures; electrical voltages and plug shapes; and many others.&gt;</span></em></p>",
+          "text": "<p><em><span style=\"color:black;\">This section is not within the scope of the project. the system is designed to be used for a single city to manage its volunteers. Internationalization and Localization may be considered in future versions.</span></em></p>",
           "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
           "history": [
             {
@@ -7438,6 +7759,17 @@
                 "name": "Bre"
               },
               "changedOn": "2026-11-10T21:47:26.906Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p><em><span style=\"color:black;\">&lt;Internationalization and localization requirements ensure that the product will be suitable for use in nations, cultures, and geographic locations other than those in which it was created. Such requirements might address differences in: currency; formatting of dates, numbers, addresses, and telephone numbers; language, including national spelling conventions within the same language (such as American versus British English), symbols used, and character sets; given name and family name order; time zones; international regulations and laws; cultural and political issues; paper sizes used; weights and measures; electrical voltages and plug shapes; and many others.&gt;</span></em></p>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T16:54:51.758Z"
             }
           ]
         }
@@ -7476,7 +7808,7 @@
         {
           "id": "86",
           "guid": "24173326-2599-4668-98ac-b91e34c31adc",
-          "text": "<p><em><span style=\"color:black;\">&lt;Examples are: legal, regulatory or financial compliance, and standards requirements; requirements for product installation, configuration, startup, and shutdown; and logging, monitoring and audit trail requirements. Instead of just combining these all under \"Other,\" add any new sections to the template that are pertinent to your project. Omit this section if all your requirements are accommodated in other sections. &gt;</span></em></p>",
+          "text": "<p><em><span style=\"color:black;\">All requirments already accomodated in other sections</span></em></p>",
           "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
           "history": [
             {
@@ -7500,6 +7832,17 @@
                 "name": "Bre"
               },
               "changedOn": "2026-11-10T21:47:26.906Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p><em><span style=\"color:black;\">&lt;Examples are: legal, regulatory or financial compliance, and standards requirements; requirements for product installation, configuration, startup, and shutdown; and logging, monitoring and audit trail requirements. Instead of just combining these all under \"Other,\" add any new sections to the template that are pertinent to your project. Omit this section if all your requirements are accommodated in other sections. &gt;</span></em></p>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T16:55:51.948Z"
             }
           ]
         }
@@ -7600,7 +7943,7 @@
         {
           "id": "90",
           "guid": "a8c96fe1-92e7-4a3a-8c11-a61eae6a3650",
-          "text": "<p><em><span style=\"color:black;\">&lt;This optional section includes or points to pertinent analysis models such as data flow diagrams, feature trees, state-transition diagrams, or entity-relationship diagrams. You might prefer to insert certain models into the relevant sections of the specification instead of collecting them at the end.&gt;</span></em></p>",
+          "text": "<p><em><span style=\"color:black;\">All models included in their respective relevant sections</span></em></p>",
           "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
           "history": [
             {
@@ -7624,6 +7967,17 @@
                 "name": "Bre"
               },
               "changedOn": "2026-11-10T21:47:26.906Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p><em><span style=\"color:black;\">&lt;This optional section includes or points to pertinent analysis models such as data flow diagrams, feature trees, state-transition diagrams, or entity-relationship diagrams. You might prefer to insert certain models into the relevant sections of the specification instead of collecting them at the end.&gt;</span></em></p>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T16:57:24.135Z"
             }
           ]
         }

@@ -2,14 +2,14 @@
   "id": "ViSc",
   "guid": "e1ae531f-1fdc-436c-998b-1c88fe2b2b1c",
   "name": "Vision and Scope Document",
-  "lastId": 69,
+  "lastId": 186,
   "createdOn": "2026-11-03T21:38:19.719Z",
   "createdBy": {
     "name": "T00727415",
     "email": "t00727415@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-11-09T17:09:34.039Z",
+  "lastChangedOn": "2026-11-26T18:38:40.424Z",
   "lastChangedBy": {
     "name": "Bre",
     "email": "a@mgail.com",
@@ -30,11 +30,6 @@
       "id": "3",
       "guid": "a95f7072-295f-418e-a7eb-a32f982b0b76",
       "text": "<p>&lt;Project&gt;</p>"
-    },
-    {
-      "id": "4",
-      "guid": "b88298e9-b84e-464e-bda3-2b08025fb038",
-      "text": "<p>Version 1.0 approved</p>"
     },
     {
       "id": "5",
@@ -95,7 +90,7 @@
     {
       "id": "11",
       "guid": "b4b59be1-30a8-42c2-bc4c-b90055df8591",
-      "text": "<p>Revision History</p><table><tbody><tr><td style=\"width:1.5in;\"><p>Name</p></td><td style=\"width:58.5pt;\"><p>Date</p></td><td style=\"width:247.7pt;\"><p>Reason For Changes</p></td><td style=\"width:1.1in;\"><p>Version</p></td></tr><tr><td style=\"width:1.5in;\"><p>&nbsp;Bre Mayall</p></td><td style=\"width:58.5pt;\"><p>&nbsp;05/10/26</p></td><td style=\"width:247.7pt;\"><p>&nbsp;Full Commit</p></td><td style=\"width:1.1in;\"><p>&nbsp;1.0</p></td></tr><tr><td style=\"width:1.5in;\"><p>&nbsp;Kyle Rougeau</p></td><td style=\"width:58.5pt;\"><p>&nbsp;02/11/26</p></td><td style=\"width:247.7pt;\"><p>&nbsp;Reformatting for integrity and traceability</p></td><td style=\"width:1.1in;\"><p>&nbsp;1.1</p></td></tr><tr><td style=\"width:1.5in;\">Kyle Rougeau</td><td style=\"width:58.5pt;\">03/11/26</td><td style=\"width:247.7pt;\">Reformatted tables and cloned into a new doc</td><td style=\"width:1.1in;\">2.0</td></tr><tr><td style=\"width:1.5in;\">Bre Mayall</td><td style=\"width:58.5pt;\">09/11/26</td><td style=\"width:247.7pt;\">Added a \"TBD\" status attribute to objects. this was done to support trackability and document completeness.<br></td><td style=\"width:1.1in;\">2.1</td></tr></tbody></table>",
+      "text": "<p>Revision History</p><table><tbody><tr><td style=\"width:1.5in;\"><p>Name</p></td><td style=\"width:58.5pt;\"><p>Date</p></td><td style=\"width:247.7pt;\"><p>Reason For Changes</p></td><td style=\"width:1.1in;\"><p>Version</p></td></tr><tr><td style=\"width:1.5in;\"><p>&nbsp;Bre Mayall</p></td><td style=\"width:58.5pt;\"><p>&nbsp;05/10/26</p></td><td style=\"width:247.7pt;\"><p>&nbsp;Full Commit</p></td><td style=\"width:1.1in;\"><p>&nbsp;1.0</p></td></tr><tr><td style=\"width:1.5in;\"><p>&nbsp;Kyle Rougeau</p></td><td style=\"width:58.5pt;\"><p>&nbsp;02/11/26</p></td><td style=\"width:247.7pt;\"><p>&nbsp;Reformatting for integrity and traceability</p></td><td style=\"width:1.1in;\"><p>&nbsp;1.1</p></td></tr><tr><td style=\"width:1.5in;\">Kyle Rougeau</td><td style=\"width:58.5pt;\">03/11/26</td><td style=\"width:247.7pt;\">Reformatted tables and cloned into a new doc</td><td style=\"width:1.1in;\">2.0</td></tr><tr><td style=\"width:1.5in;\">Bre Mayall</td><td style=\"width:58.5pt;\">09/11/26</td><td style=\"width:247.7pt;\">Added a \"TBD\" status attribute to objects. this was done to support trackability and document completeness.</td><td style=\"width:1.1in;\">2.1</td></tr><tr><td style=\"width:1.5in;\">Bre Mayall</td><td style=\"width:58.5pt;\">26/11/26</td><td style=\"width:247.7pt;\">removed all tables and replaced with individual objects to support tractability. also added notes on sections that where not applicable to this release</td><td style=\"width:1.1in;\"><br></td></tr></tbody></table>",
       "history": [
         {
           "attributesChanged": {
@@ -142,6 +137,17 @@
             "name": "Bre"
           },
           "changedOn": "2026-11-09T17:09:34.039Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<p>Revision History</p><table><tbody><tr><td style=\"width:1.5in;\"><p>Name</p></td><td style=\"width:58.5pt;\"><p>Date</p></td><td style=\"width:247.7pt;\"><p>Reason For Changes</p></td><td style=\"width:1.1in;\"><p>Version</p></td></tr><tr><td style=\"width:1.5in;\"><p>&nbsp;Bre Mayall</p></td><td style=\"width:58.5pt;\"><p>&nbsp;05/10/26</p></td><td style=\"width:247.7pt;\"><p>&nbsp;Full Commit</p></td><td style=\"width:1.1in;\"><p>&nbsp;1.0</p></td></tr><tr><td style=\"width:1.5in;\"><p>&nbsp;Kyle Rougeau</p></td><td style=\"width:58.5pt;\"><p>&nbsp;02/11/26</p></td><td style=\"width:247.7pt;\"><p>&nbsp;Reformatting for integrity and traceability</p></td><td style=\"width:1.1in;\"><p>&nbsp;1.1</p></td></tr><tr><td style=\"width:1.5in;\">Kyle Rougeau</td><td style=\"width:58.5pt;\">03/11/26</td><td style=\"width:247.7pt;\">Reformatted tables and cloned into a new doc</td><td style=\"width:1.1in;\">2.0</td></tr><tr><td style=\"width:1.5in;\">Bre Mayall</td><td style=\"width:58.5pt;\">09/11/26</td><td style=\"width:247.7pt;\">Added a \"TBD\" status attribute to objects. this was done to support trackability and document completeness.<br></td><td style=\"width:1.1in;\">2.1</td></tr></tbody></table>"
+          },
+          "changedBy": {
+            "company": "a",
+            "email": "a@mgail.com",
+            "name": "Bre"
+          },
+          "changedOn": "2026-11-26T18:38:40.424Z"
         }
       ]
     },
@@ -160,7 +166,176 @@
           "id": "14",
           "guid": "ea164607-1313-4ef4-ad17-745000b34fdd",
           "heading": "Business Problem or Opportunity",
-          "text": "<p>Situation:</p><p>The current volunteer management system is in-person, manual, and decentralized.</p><p><br></p><p>Problem:</p><p>The in-person and manual aspects slow down intake, reduce intake rates, and make it difficult to contact volunteers in the case of a situation like the COVID pandemic. The decentralized nature makes it difficult to access accurate data on demand and resource</p><p><br></p><p>Implication:</p><p>&nbsp;Due to inadequate data, planning procedures can break down and The City can be blind-sided by resource shortages, causing a system failure, that otherwise could have been predicted – or even avoided. If, in the future, another COVID-like situation occurs, there could be an extreme shortage of volunteers.</p><p><br></p><p>Benefit<strong>:&nbsp;</strong></p><p>Planning procedures can become easier. Accurate reporting can predict possible system failures before they happen. The system can become more robust against emergencies. An online automated or semi-automated system can be easily adapted to serve other purposes. Additionally, businesses can benefit from increased transactions due to lower crime rate due to increased community action. This economic boon could inspire sponsors to support the project or the volunteers.</p><p><br></p><p>Vision:&nbsp;</p><p>desired future state would be a state where the recruitment process is shortened to 3 days, system failures would occur fewer than two times a year, local shops see around a 10% increase in transactions, sponsors will support the project and volunteers. The solution would be adaptable enough to support volunteer management in other facets of municipal government.</p>"
+          "history": [
+            {
+              "attributesChanged": {
+                "text": "<p>Situation:</p><p>The current volunteer management system is in-person, manual, and decentralized.</p><p><br></p><p>Problem:</p><p>The in-person and manual aspects slow down intake, reduce intake rates, and make it difficult to contact volunteers in the case of a situation like the COVID pandemic. The decentralized nature makes it difficult to access accurate data on demand and resource</p><p><br></p><p>Implication:</p><p>&nbsp;Due to inadequate data, planning procedures can break down and The City can be blind-sided by resource shortages, causing a system failure, that otherwise could have been predicted – or even avoided. If, in the future, another COVID-like situation occurs, there could be an extreme shortage of volunteers.</p><p><br></p><p>Benefit<strong>:&nbsp;</strong></p><p>Planning procedures can become easier. Accurate reporting can predict possible system failures before they happen. The system can become more robust against emergencies. An online automated or semi-automated system can be easily adapted to serve other purposes. Additionally, businesses can benefit from increased transactions due to lower crime rate due to increased community action. This economic boon could inspire sponsors to support the project or the volunteers.</p><p><br></p><p>Vision:&nbsp;</p><p>desired future state would be a state where the recruitment process is shortened to 3 days, system failures would occur fewer than two times a year, local shops see around a 10% increase in transactions, sponsors will support the project and volunteers. The solution would be adaptable enough to support volunteer management in other facets of municipal government.</p>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T17:46:36.615Z"
+            }
+          ],
+          "children": [
+            {
+              "id": "71",
+              "guid": "f8863daf-44a5-42b6-8d88-b2ce80c43358",
+              "heading": "Situation:",
+              "text": "<p>The current volunteer management system is in-person, manual, and decentralized.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "14",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:46:08.389Z",
+                  "docId": "ViSc",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": null,
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:46:47.970Z"
+                }
+              ]
+            },
+            {
+              "id": "70",
+              "guid": "b317da30-4286-486e-a51a-8709cd7740a2",
+              "heading": "Problem:",
+              "text": "<p>The in-person and manual aspects slow down intake, reduce intake rates, and make it difficult to contact volunteers in the case of a situation like the COVID pandemic. The decentralized nature makes it difficult to access accurate data on demand and resource</p>",
+              "history": [
+                {
+                  "affectedNodeId": "14",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:46:02.659Z",
+                  "docId": "ViSc",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": null,
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:47:15.106Z"
+                }
+              ]
+            },
+            {
+              "id": "72",
+              "guid": "1e674305-4fe4-41c1-91ee-3915dda9c046",
+              "heading": "Implication:",
+              "text": "<p>Due to inadequate data, planning procedures can break down and The City can be blind-sided by resource shortages, causing a system failure, that otherwise could have been predicted – or even avoided. If, in the future, another COVID-like situation occurs, there could be an extreme shortage of volunteers.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "14",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:46:16.402Z",
+                  "docId": "ViSc",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": null,
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:47:28.032Z"
+                }
+              ]
+            },
+            {
+              "id": "73",
+              "guid": "271c30ec-a94f-40bb-a606-f14362d0b6d6",
+              "heading": "Benefit:",
+              "text": "<p>Planning procedures can become easier. Accurate reporting can predict possible system failures before they happen. The system can become more robust against emergencies. An online automated or semi-automated system can be easily adapted to serve other purposes. Additionally, businesses can benefit from increased transactions due to lower crime rate due to increased community action. This economic boon could inspire sponsors to support the project or the volunteers.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "14",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:46:23.799Z",
+                  "docId": "ViSc",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": null,
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:47:41.425Z"
+                }
+              ]
+            },
+            {
+              "id": "74",
+              "guid": "14b7dd12-058d-4bb5-846d-5224dc5ce7d8",
+              "heading": "Vision:",
+              "text": "<p>desired future state would be a state where the recruitment process is shortened to 3 days, system failures would occur fewer than two times a year, local shops see around a 10% increase in transactions, sponsors will support the project and volunteers. The solution would be adaptable enough to support volunteer management in other facets of municipal government.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "14",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:46:27.077Z",
+                  "docId": "ViSc",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": null,
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:47:48.181Z"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "15",
@@ -170,22 +345,78 @@
             {
               "id": "16",
               "guid": "4eddac83-f5d7-4fea-917d-b8cf347666e9",
-              "heading": "The system shall track 85% of reported cases."
+              "text": "<p>BO-1: The system shall track 85% of reported cases.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "The system shall track 85% of reported cases.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:49:55.442Z"
+                }
+              ]
             },
             {
               "id": "17",
               "guid": "2ddde0ae-bf8e-47a5-9343-b3a0923acaf0",
-              "heading": "The system shall track 60% of senior cases."
+              "text": "<p>BO-2: The system shall track 60% of senior cases.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "The system shall track 60% of senior cases.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:50:07.570Z"
+                }
+              ]
             },
             {
               "id": "18",
               "guid": "7553a013-5614-410f-843c-48fa7472b8ad",
-              "heading": "The solution shall reduce the annual quantity of system failures to fewer than two."
+              "text": "<p>BO-3: The solution shall reduce the annual quantity of system failures to fewer than two.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "The solution shall reduce the annual quantity of system failures to fewer than two.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:50:14.925Z"
+                }
+              ]
             },
             {
               "id": "19",
               "guid": "35aab811-1f82-49f4-9156-6f89c3ad9e77",
-              "heading": "The solution shall reduce volunteer assignment time (after police check) from around four days to 24 hours or less."
+              "text": "<p>BO-3: The solution shall reduce volunteer assignment time (after police check) from around four days to 24 hours or less.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "The solution shall reduce volunteer assignment time (after police check) from around four days to 24 hours or less.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:50:24.397Z"
+                }
+              ]
             }
           ]
         },
@@ -197,17 +428,59 @@
             {
               "id": "21",
               "guid": "97e88e6d-4695-49f4-9dab-63b6bbc163df",
-              "heading": "Volunteer intake volume"
+              "text": "<p>SM1: Volunteer intake volume</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Volunteer intake volume",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:50:56.300Z"
+                }
+              ]
             },
             {
               "id": "22",
               "guid": "27830ed5-b4ef-40fb-8afd-df69dafb369c",
-              "heading": "Business profit margins / transaction reporting"
+              "text": "<p>SM2: Business profit margins / transaction reporting</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Business profit margins / transaction reporting",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:51:02.824Z"
+                }
+              ]
             },
             {
               "id": "23",
               "guid": "ba0a4c8c-a3e9-4afe-946f-74acebc387df",
-              "heading": "Senior health outcomes"
+              "text": "<p>SM3: Senior health outcomes</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Senior health outcomes",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:51:11.055Z"
+                }
+              ]
             }
           ]
         },
@@ -235,8 +508,7 @@
           "id": "25",
           "guid": "9541243f-317d-43ae-a128-9fe2a457b625",
           "heading": "Business Risks",
-          "text": "<p><span>TBD – Have not had that conversation yet</span></p>",
-          "Status": "TBD",
+          "text": "<p>Business risks are not as applicable to this project since it is a non-profit software developed for the client.&nbsp;</p>",
           "history": [
             {
               "attributesChanged": {
@@ -248,6 +520,28 @@
                 "name": "Bre"
               },
               "changedOn": "2026-11-09T17:02:26.403Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p><span>TBD – Have not had that conversation yet</span></p>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T17:52:57.124Z"
+            },
+            {
+              "attributesChanged": {
+                "Status": "TBD"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T17:53:01.965Z"
             }
           ]
         },
@@ -259,12 +553,40 @@
             {
               "id": "27",
               "guid": "cc28f1a4-8670-4a24-b6c8-84fb6f89071f",
-              "heading": "Better application process implies more volunteers"
+              "text": "<p>BA1: Better application process implies more volunteers</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Better application process implies more volunteers",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:53:19.104Z"
+                }
+              ]
             },
             {
               "id": "28",
               "guid": "51d05d76-ddd6-4ec7-b3d9-9fe79cf23a15",
-              "heading": "Works with an automatic government system to process background checks."
+              "text": "<p>BA2: Works with an automatic government system to process background checks.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Works with an automatic government system to process background checks.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:53:25.559Z"
+                }
+              ]
             }
           ]
         }
@@ -342,27 +664,107 @@
             {
               "id": "31",
               "guid": "14c8d466-a525-4dbe-9373-19d12c8da1a0",
-              "heading": "Reduce the volunteer assignment time to 30%, provide volunteer services within three days."
+              "text": "<p>Reduce the volunteer assignment time to 30%, provide volunteer services within three days.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Reduce the volunteer assignment time to 30%, provide volunteer services within three days.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:53:51.614Z"
+                }
+              ]
             },
             {
               "id": "32",
               "guid": "5e6ac1de-16f6-4d30-a8c6-a796d6ef883a",
-              "heading": "Daily notification and forecasts of cases needed for the next week."
+              "text": "<p>Daily notification and forecasts of cases needed for the next week.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Daily notification and forecasts of cases needed for the next week.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:53:55.094Z"
+                }
+              ]
             },
             {
               "id": "33",
               "guid": "df9982b3-3b5c-4c7e-9427-c6e6f0b51e61",
-              "heading": "Reduce volunteer shortage to less than two times per year."
+              "text": "<p>Reduce volunteer shortage to less than two times per year.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Reduce volunteer shortage to less than two times per year.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:53:58.683Z"
+                }
+              ]
             },
             {
               "id": "34",
               "guid": "cf9cc6d2-2f94-4b79-bfee-2a662005c87d",
-              "heading": "Process background checks within 48 hours by interfacing with the upcoming automated government system as opposed to taking 10 days to do it manually."
+              "text": "<p>Process background checks within 48 hours by interfacing with the upcoming automated government system as opposed to taking 10 days to do it manually.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Process background checks within 48 hours by interfacing with the upcoming automated government system as opposed to taking 10 days to do it manually.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:54:01.071Z"
+                }
+              ]
             },
             {
               "id": "35",
               "guid": "0d506e0c-89a9-4e41-a6ee-1dc90518917a",
-              "heading": "Supports 10k to 15k cases, tracks 60% of senior cases, and provides support to 85% of reported cases."
+              "text": "<p>Supports 10k to 15k cases, tracks 60% of senior cases, and provides support to 85% of reported cases.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Supports 10k to 15k cases, tracks 60% of senior cases, and provides support to 85% of reported cases."
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:54:04.253Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:54:05.733Z"
+                }
+              ]
             }
           ]
         },
@@ -374,27 +776,117 @@
             {
               "id": "37",
               "guid": "9e676250-a5e0-48c5-a339-002776a9eb25",
-              "heading": "This volunteer system can reduce the crime rate, increase business transactions of Downtown shops by 10%."
+              "text": "<p>This volunteer system can reduce the crime rate, increase business transactions of Downtown shops by 10%.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "This volunteer system can reduce the crime rate, increase business transactions of Downtown shops by 10%.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:54:27.735Z"
+                }
+              ]
             },
             {
               "id": "38",
               "guid": "6b140145-7f12-415f-a22b-0fac49dbd32f",
-              "heading": "Reduce the volunteer assignment time to 30%, provide volunteer services within three days. This will provide faster aid to seniors."
+              "text": "<p>Reduce the volunteer assignment time to 30%, provide volunteer services within three days. This will provide faster aid to seniors.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Reduce the volunteer assignment time to 30%, provide volunteer services within three days. This will provide faster aid to seniors.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:54:31.496Z"
+                }
+              ]
             },
             {
               "id": "39",
               "guid": "9053379b-a28a-4bbc-81d0-00635ccbbc33",
-              "heading": "Reduce volunteer shortage to less than two times per year and provide daily notification and forecasts of cases needed for the next week. This will prioritize cases and prevent gaps or overlap for efficient case management."
+              "text": "<p>Reduce volunteer shortage to less than two times per year and provide daily notification and forecasts of cases needed for the next week. This will prioritize cases and prevent gaps or overlap for efficient case management.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Reduce volunteer shortage to less than two times per year and provide daily notification and forecasts of cases needed for the next week. This will prioritize cases and prevent gaps or overlap for efficient case management.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:54:37.504Z"
+                }
+              ]
             },
             {
               "id": "40",
               "guid": "ea2a79eb-b8a8-4e53-8565-d3c4b75e7da5",
-              "heading": "Process background checks within 48 hours. This will help speed up the volunteer registration system and allow volunteers to start work sooner."
+              "text": "<p>Process background checks within 48 hours. This will help speed up the volunteer registration system and allow volunteers to start work sooner.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Process background checks within 48 hours. This will help speed up the volunteer registration system and allow volunteers to start work sooner."
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:54:40.038Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:54:41.579Z"
+                }
+              ]
             },
             {
               "id": "41",
               "guid": "3b275bfe-74d9-4a9b-9d0a-458c242cfb05",
-              "heading": "Supports 10k to 15k cases, tracks 60% of senior cases, and provides support to 85% of reported cases. This will provide support to the majority of senior citizens who need help."
+              "text": "<p>Supports 10k to 15k cases, tracks 60% of senior cases, and provides support to 85% of reported cases. This will provide support to the majority of senior citizens who need help.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Supports 10k to 15k cases, tracks 60% of senior cases, and provides support to 85% of reported cases. This will provide support to the majority of senior citizens who need help."
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:54:44.310Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:54:45.803Z"
+                }
+              ]
             }
           ]
         },
@@ -404,14 +896,94 @@
           "heading": "Scope of Subsequent Releases",
           "children": [
             {
+              "id": "75",
+              "guid": "348e0d2a-26ff-4287-b512-2832b3d695ec",
+              "text": "<p>Gain and incorporate information based on dates, budget, team size, and quality targets</p><table><thead><tr></tr></thead></table>",
+              "Status": "TBD",
+              "history": [
+                {
+                  "affectedNodeId": "42",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:55:25.738Z",
+                  "docId": "ViSc",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "Status": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:55:35.760Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:30:41.294Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>Some information is not included in this release such as dates, budget, team size, or quality targets, so those will be expanded upon in a future release</p><table><thead><tr></tr></thead></table>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:31:15.201Z"
+                }
+              ]
+            },
+            {
               "id": "43",
               "guid": "d8a1f98b-a1c3-412f-9cfb-6d76d29211f1",
-              "heading": "Reduce volunteer assignment time."
+              "text": "<p>Reduce volunteer assignment time.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Reduce volunteer assignment time.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:55:06.572Z"
+                }
+              ]
             },
             {
               "id": "44",
               "guid": "6e2d25e3-38a3-448e-8ae5-11c4f515185d",
-              "heading": "Increase percent of senior cases tracked and supported."
+              "text": "<p>Increase percent of senior cases tracked and supported.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Increase percent of senior cases tracked and supported.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:55:09.946Z"
+                }
+              ]
             }
           ]
         },
@@ -419,7 +991,50 @@
           "id": "45",
           "guid": "e2d33f89-c06f-424c-95ef-467e1cabefa1",
           "heading": "Limitations and Exclusions",
-          "text": "<p><span>Does not offer remote tutors to kids but rather provides additional training and coaching for special cases</span></p>"
+          "history": [
+            {
+              "attributesChanged": {
+                "text": "<p><span>Does not offer remote tutors to kids but rather provides additional training and coaching for special cases</span></p>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T17:55:51.987Z"
+            }
+          ],
+          "children": [
+            {
+              "id": "76",
+              "guid": "8b733d0a-a578-436e-b630-1c48b22d776f",
+              "text": "<p>Does not offer remote tutors to kids but rather provides additional training and coaching for special cases</p>",
+              "history": [
+                {
+                  "affectedNodeId": "45",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:55:56.586Z",
+                  "docId": "ViSc",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:55:56.586Z"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "46",
@@ -453,7 +1068,7 @@
           "id": "50",
           "guid": "67206e3f-3711-4183-9e2f-5b73b3020296",
           "heading": "Stakeholder Profiles",
-          "text": "<p>Stakeholders pulled from the interview. Interest and influence ratings are our own estimates.</p><p>TBD: concerns for everyone except the Mayor and the Administrator of Elementary Education weren't covered in the interview. Need follow-up meetings with the Mayor/BA, plus short interviews with volunteers, seniors or care workers, and local business owners. Ratings should be confirmed at the same time.</p><table><thead><tr><td><p>Stakeholder</p></td><td><p>Roles</p></td><td><p>Interests</p></td><td><p>Influence</p></td><td><p>Needs</p></td><td><p>Concerns</p></td></tr></thead></table>",
+          "text": "<p>The concerns for some of the roles where not obtained for this release</p>",
           "Status": "TBD",
           "history": [
             {
@@ -466,111 +1081,2200 @@
                 "name": "Bre"
               },
               "changedOn": "2026-11-09T17:02:31.843Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p>Stakeholders pulled from the interview. Interest and influence ratings are our own estimates.</p><p>TBD: concerns for everyone except the Mayor and the Administrator of Elementary Education weren't covered in the interview. Need follow-up meetings with the Mayor/BA, plus short interviews with volunteers, seniors or care workers, and local business owners. Ratings should be confirmed at the same time.</p><table><thead><tr><td><p>Stakeholder</p></td><td><p>Roles</p></td><td><p>Interests</p></td><td><p>Influence</p></td><td><p>Needs</p></td><td><p>Concerns</p></td></tr></thead></table>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T17:56:27.027Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p>Stakeholders pulled from the interview. Interest and influence ratings are our own estimates.</p><p>TBD: concerns for everyone except the Mayor and the Administrator of Elementary Education weren't covered in the interview. Need follow-up meetings with the Mayor/BA, plus short interviews with volunteers, seniors or care workers, and local business owners. Ratings should be confirmed at the same time.</p><p>Stakeholder</p><p>Roles</p><p>Interests</p><p>Influence</p><p>Needs</p><p>Concerns</p>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T17:56:31.306Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p>Stakeholders pulled from the interview. Interest and influence ratings are our own estimates.</p><p>TBD: concerns for everyone except the Mayor and the Administrator of Elementary Education weren't covered in the interview. Need follow-up meetings with the Mayor/BA, plus short interviews with volunteers, seniors or care workers, and local business owners. Ratings should be confirmed at the same time.</p><p><br></p>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T18:32:13.027Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p>Stakeholders pulled from the interview. Interest and influence ratings are our own estimates.</p><p>TBD: concerns for everyone except the Mayor and the Administrator of Elementary Education weren't covered in the interview. Need follow-up meetings with the Mayor/BA, plus short interviews with volunteers, seniors or care workers, and local business owners. Ratings should be confirmed at the same time.</p><p><br><br>The concerns for the&nbsp;</p>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T18:33:07.954Z"
             }
           ],
           "children": [
             {
               "id": "51",
               "guid": "d11b140a-194c-4b8e-a897-10510865f03d",
-              "text": "<table><tbody><tr><td><p>Mayor</p></td><td><p>Project Sponsor</p></td><td><p>High</p></td><td><p>High</p></td><td><p>Central view of demand and volunteers</p><p><br></p><p>Daily forecast of next week's needed cases</p><p><br></p><p>Year 1: track 60% of senior cases, support 85% of reported cases</p><p><br></p><p>Fewer than 2 volunteer shortages per year</p></td><td><p>Sudden volunteer shortage</p><p><br></p><p>Volunteers without the minimum education level</p><p><br></p><p>Volunteers without a police background check</p></td></tr></tbody></table>"
-            },
-            {
-              "id": "52",
-              "guid": "525a08c3-0bcc-416f-a171-d43a978e4f0f",
-              "text": "<table style=\"width: 100%;\"><colgroup><col style=\"width: 14.5455%;\"><col style=\"width: 12.3636%;\"><col style=\"width: 8%;\"><col style=\"width: 7.2727%;\"><col style=\"width: 50.5455%;\"><col style=\"width: 7.2727%;\"></colgroup><tbody><tr><td><p>Volunteers</p></td><td><p>End user</p></td><td><p>High</p></td><td><p>Low</p></td><td><p>Get assigned faster</p><p><br></p><p>Incentives/promotions from local sponsors</p></td><td><p>TBD</p></td></tr></tbody></table>",
-              "Status": "TBD",
+              "heading": "Stakeholder:Mayor",
               "history": [
                 {
                   "attributesChanged": {
-                    "Status": null
+                    "text": "<table><tbody><tr><td><p>Mayor</p></td><td><p>Project Sponsor</p></td><td><p>High</p></td><td><p>High</p></td><td><p>Central view of demand and volunteers</p><p><br></p><p>Daily forecast of next week's needed cases</p><p><br></p><p>Year 1: track 60% of senior cases, support 85% of reported cases</p><p><br></p><p>Fewer than 2 volunteer shortages per year</p></td><td><p>Sudden volunteer shortage</p><p><br></p><p>Volunteers without the minimum education level</p><p><br></p><p>Volunteers without a police background check</p></td></tr></tbody></table>"
                   },
                   "changedBy": {
                     "company": "a",
                     "email": "a@mgail.com",
                     "name": "Bre"
                   },
-                  "changedOn": "2026-11-09T17:02:39.042Z"
+                  "changedOn": "2026-11-26T17:57:36.981Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>Stakeholder:Mayor</p><p>Roles:Project Sponsor</p><p>Interests: High</p><p>Influence: High</p><p>Needs:</p><p>Central view of demand and volunteers</p><p><br></p><p>Daily forecast of next week's needed cases</p><p><br></p><p>Year 1: track 60% of senior cases, support 85% of reported cases</p><p><br></p><p>Fewer than 2 volunteer shortages per year</p><p>Concerns:&nbsp;</p><p>Sudden volunteer shortage</p><p><br></p><p>Volunteers without the minimum education level</p><p><br></p><p>Volunteers without a police background check</p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:57:57.786Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>Stakeholder:Mayor</p><p>Roles:Project Sponsor</p><p>Interests: High</p><p>Influence: High</p><p><br></p><p>Central view of demand and volunteers</p><p><br></p><p>Daily forecast of next week's needed cases</p><p><br></p><p>Year 1: track 60% of senior cases, support 85% of reported cases</p><p><br></p><p>Fewer than 2 volunteer shortages per year</p><p>Concerns:&nbsp;</p><p>Sudden volunteer shortage</p><p><br></p><p>Volunteers without the minimum education level</p><p><br></p><p>Volunteers without a police background check</p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:58:04.940Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>Stakeholder:Mayor</p><p>Roles:Project Sponsor</p><p>Interests: High</p><p>Influence: High</p><p><br></p><p><br></p><p>Concerns:&nbsp;</p><p>Sudden volunteer shortage</p><p><br></p><p>Volunteers without the minimum education level</p><p><br></p><p>Volunteers without a police background check</p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:58:20.442Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>Stakeholder:Mayor</p><p>Roles:Project Sponsor</p><p>Interests: High</p><p>Influence: High</p><p><br></p><p><br></p><p><br></p><p>Sudden volunteer shortage</p><p><br></p><p>Volunteers without the minimum education level</p><p><br></p><p>Volunteers without a police background check</p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:58:32.388Z"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": null,
+                    "text": "<p>Stakeholder:Mayor</p><p>Roles:Project Sponsor</p><p>Interests: High</p><p>Influence: High</p><p><br></p><p><br></p><p><br></p><p><br></p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:58:56.052Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p><br></p><p>Roles:Project Sponsor</p><p>Interests: High</p><p>Influence: High</p><p><br></p><p><br></p><p><br></p><p><br></p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:59:20.454Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p><br></p><p><br></p><p>Interests: High</p><p>Influence: High</p><p><br></p><p><br></p><p><br></p><p><br></p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:59:24.065Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p><br></p><p><br></p><p><br></p><p>Influence: High</p><p><br></p><p><br></p><p><br></p><p><br></p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:59:28.694Z"
+                }
+              ],
+              "children": [
+                {
+                  "id": "81",
+                  "guid": "8740707f-0a15-4e9a-8f30-1d73a9c4016c",
+                  "heading": "Role:",
+                  "text": "<p>Project Sponsor</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "51",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:59:14.934Z",
+                      "docId": "ViSc",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:59:21.597Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": null,
+                        "text": "<p>Roles:Project Sponsor</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:59:44.974Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "80",
+                  "guid": "20740a30-fef7-4331-bb7e-eddfef0759b6",
+                  "heading": "Interests: ",
+                  "text": "<p>High</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "51",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:59:06.934Z",
+                      "docId": "ViSc",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:59:26.157Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": null,
+                        "text": "<p>Interests: High</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:59:37.169Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "79",
+                  "guid": "7a69020c-d8da-431a-94ea-28e5d5b6f813",
+                  "heading": "Influence: ",
+                  "text": "<p>High</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "51",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:59:02.667Z",
+                      "docId": "ViSc",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": null,
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:59:32.623Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "77",
+                  "guid": "2db91988-7cf9-4aad-9919-67fcbd25296e",
+                  "heading": "Needs: ",
+                  "history": [
+                    {
+                      "affectedNodeId": "51",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:57:54.370Z",
+                      "docId": "ViSc",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:58:00.076Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": "Needs:",
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:58:13.155Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Central view of demand and volunteers</p><p><br></p><p>Daily forecast of next week's needed cases</p><p><br></p><p>Year 1: track 60% of senior cases, support 85% of reported cases</p><p><br></p><p>Fewer than 2 volunteer shortages per year</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:00:12.147Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p><br></p><p><br></p><p>Daily forecast of next week's needed cases</p><p><br></p><p>Year 1: track 60% of senior cases, support 85% of reported cases</p><p><br></p><p>Fewer than 2 volunteer shortages per year</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:00:16.083Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p><br></p><p><br></p><p><br></p><p><br></p><p>Year 1: track 60% of senior cases, support 85% of reported cases</p><p><br></p><p>Fewer than 2 volunteer shortages per year</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:00:21.919Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p><br></p><p><br></p><p><br></p><p><span style=\"background-color: transparent; color: inherit;\">s</span></p><p><br></p><p>Fewer than 2 volunteer shortages per year</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:00:26.668Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p><br></p><p><br></p><p><br></p><p><span style=\"background-color: transparent; color: inherit;\">s</span></p><p><br></p><p><br></p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:00:31.317Z"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "85",
+                      "guid": "4765b1af-0c61-412a-aa05-0991e935a371",
+                      "text": "<p>Central view of demand and volunteers</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "77",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:09.875Z",
+                          "docId": "ViSc",
+                          "structureAction": "Create"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:13.634Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "84",
+                      "guid": "f6a672f0-e1da-4ded-bedf-d03c97e4217b",
+                      "text": "<p>Daily forecast of next week's needed cases</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "77",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:04.878Z",
+                          "docId": "ViSc",
+                          "structureAction": "Create"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:19.164Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "83",
+                      "guid": "b13fa20e-f6db-40fc-ac51-04feda946698",
+                      "text": "<p>Year 1: track 60% of senior cases, support 85% of reported case</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "77",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:02.116Z",
+                          "docId": "ViSc",
+                          "structureAction": "Create"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:23.664Z"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": "<p><br></p><p>Year 1: track 60% of senior cases, support 85% of reported case</p>"
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:35.579Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "82",
+                      "guid": "840cf435-7f30-4ef5-b59d-86e2a08ac39b",
+                      "text": "<p>Fewer than 2 volunteer shortages per year</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "77",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T17:59:58.575Z",
+                          "docId": "ViSc",
+                          "structureAction": "Create"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:27.387Z"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "78",
+                  "guid": "67b298b3-7fd8-4e18-bd40-0086c7c96459",
+                  "heading": "Concerns:",
+                  "history": [
+                    {
+                      "affectedNodeId": "51",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:58:29.801Z",
+                      "docId": "ViSc",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:58:29.801Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T17:58:34.511Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Sudden volunteer shortage</p><p><br></p><p>Volunteers without the minimum education level</p><p><br></p><p>Volunteers without a police background check</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:01:14.673Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p><br></p><p><br></p><p>Volunteers without the minimum education level</p><p><br></p><p>Volunteers without a police background check</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:01:18.460Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p><br></p><p><br></p><p><br></p><p><br></p><p>Volunteers without a police background check</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:01:23.053Z"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "88",
+                      "guid": "b21a7eeb-12ce-44d1-b290-9727e93018e1",
+                      "text": "<p>Sudden volunteer shortage</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "78",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:50.616Z",
+                          "docId": "ViSc",
+                          "structureAction": "Create"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:01:15.927Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "87",
+                      "guid": "aa0f30a7-184a-4a96-9605-e072383456b9",
+                      "text": "<p>Volunteers without the minimum education level</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "78",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:47.095Z",
+                          "docId": "ViSc",
+                          "structureAction": "Create"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:01:19.671Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "86",
+                      "guid": "79b05018-2a61-4e3c-9b99-61f687c4be7c",
+                      "text": "<p>Volunteers without a police background check</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "78",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:00:43.520Z",
+                          "docId": "ViSc",
+                          "structureAction": "Create"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:01:24.679Z"
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "53",
-              "guid": "bdf4c573-23b5-46f9-a161-26f9e7757409",
-              "text": "<table><tbody><tr><td><p>Senior people</p></td><td><p>Community member</p></td><td><p>High</p></td><td><p>Low</p></td><td><p>Help with daily calls, wellness education, etc.</p><p><br></p><p>Receive service within 3 days</p></td><td><p>TBD</p></td></tr></tbody></table>",
-              "Status": "TBD",
+              "id": "89",
+              "guid": "79632649-ca0b-443f-ab3e-ee804c25ba96",
+              "heading": "Stakeholder: Volunteer",
               "history": [
                 {
+                  "affectedNodeId": "51",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:03:02.563Z",
+                  "docId": "ViSc",
+                  "structureAction": "Copy"
+                },
+                {
                   "attributesChanged": {
-                    "Status": null
+                    "heading": "Stakeholder:Mayor"
                   },
                   "changedBy": {
                     "company": "a",
                     "email": "a@mgail.com",
                     "name": "Bre"
                   },
-                  "changedOn": "2026-11-09T17:02:40.178Z"
+                  "changedOn": "2026-11-26T18:03:26.920Z"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Stakeholder:"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:07:58.463Z"
+                }
+              ],
+              "children": [
+                {
+                  "id": "90",
+                  "guid": "922c3795-61cd-46db-97c9-b911fc89d633",
+                  "heading": "Role:",
+                  "text": "<p>End user</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "81",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:03:02.563Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Project Sponsor</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:03:32.734Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:06:50.353Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p><br></p><p>End user</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:06:55.152Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "91",
+                  "guid": "c6b3a5d8-4b6d-49db-bf7b-9d030842540b",
+                  "heading": "Interests: ",
+                  "text": "<p>High</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "80",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:03:02.563Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>High</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:03:35.260Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:06:59.850Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "92",
+                  "guid": "c2f85693-35ba-40a4-9e1c-7f20ad3d18a7",
+                  "heading": "Influence: ",
+                  "text": "<p>Low</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "79",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:03:02.563Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>High</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:03:37.380Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:07:03.273Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "93",
+                  "guid": "7bd0efd7-bbde-43a2-a3d0-b47431c00ccb",
+                  "heading": "Needs: ",
+                  "history": [
+                    {
+                      "affectedNodeId": "77",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:03:02.563Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "94",
+                      "guid": "f612b3b0-4e54-4d3e-891d-7b30c5fd02ce",
+                      "text": "<p>Get assigned faster</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "85",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:03:02.563Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": "<p>Central view of demand and volunteers</p>"
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:03:49.291Z"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:07:11.061Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "95",
+                      "guid": "f708b2cf-8133-4735-80a5-8525bb184052",
+                      "text": "<p>Incentives/promotions from local sponsors</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "84",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:03:02.563Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": "<p>Daily forecast of next week's needed cases</p>"
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:03:52.326Z"
+                        },
+                        {
+                          "attributesChanged": {
+                            "deleted": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:07:15.820Z"
+                        },
+                        {
+                          "attributesChanged": {
+                            "deleted": true
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:07:16.102Z"
+                        },
+                        {
+                          "attributesChanged": {
+                            "deleted": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:07:16.811Z"
+                        },
+                        {
+                          "attributesChanged": {
+                            "deleted": true
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:07:19.865Z"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:07:24.635Z"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "98",
+                  "guid": "9154c00d-5549-4fd7-9691-dd0e4a16dd0b",
+                  "heading": "Concerns:",
+                  "Status": "TBD",
+                  "history": [
+                    {
+                      "affectedNodeId": "78",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:03:02.563Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "Status": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:15:28.137Z"
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "54",
-              "guid": "c89abaac-c504-4706-8e79-dc60632d8c28",
-              "text": "<table><tbody><tr><td><p>Daily care workers</p></td><td><p>Community member</p></td><td><p>Low</p></td><td><p>Low</p></td><td><p>Volunteer support to cover the labor shortage</p></td><td><p>TBD</p></td></tr></tbody></table>",
-              "Status": "TBD",
+              "id": "102",
+              "guid": "f48012de-d9e9-4d2b-84c4-9c93c4b18141",
+              "heading": "Stakeholder: Seniors",
               "history": [
                 {
+                  "affectedNodeId": "89",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:04:15.430Z",
+                  "docId": "ViSc",
+                  "structureAction": "Copy"
+                },
+                {
                   "attributesChanged": {
-                    "Status": null
+                    "heading": "Stakeholder:"
                   },
                   "changedBy": {
                     "company": "a",
                     "email": "a@mgail.com",
                     "name": "Bre"
                   },
-                  "changedOn": "2026-11-09T17:02:41.022Z"
+                  "changedOn": "2026-11-26T18:05:42.339Z"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Stakeholder: Volunteer"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:07:55.266Z"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Stakeholder: "
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:10:03.766Z"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Stakeholder: Client"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:15:55.688Z"
+                }
+              ],
+              "children": [
+                {
+                  "id": "103",
+                  "guid": "c651a64c-0e90-4ae3-9060-577e4c6762f3",
+                  "heading": "Role:",
+                  "text": "<p>Client / community member</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "90",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:15.430Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:05:54.379Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p><span style=\"text-align: left;\">Senior people</span></p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:08:37.850Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p><span style=\"text-align: left;\">Senior people or student</span></p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:16:04.525Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "104",
+                  "guid": "d7fe49e1-20d1-4f9e-b28b-4cc750bc1c71",
+                  "heading": "Interests: ",
+                  "text": "<p>High</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "91",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:15.430Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:08:16.543Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "105",
+                  "guid": "cab556de-4840-4688-bff6-7c4ac7fdafde",
+                  "heading": "Influence: ",
+                  "text": "<p>Low</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "92",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:15.430Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:08:19.975Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "106",
+                  "guid": "6aaab3a9-202a-46dd-8814-65da8f94c2a4",
+                  "heading": "Needs: ",
+                  "history": [
+                    {
+                      "affectedNodeId": "93",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:15.430Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "107",
+                      "guid": "d76e90f6-180b-44b8-b830-b8351e88076b",
+                      "text": "<p>Help with daily calls, wellness education, etc.</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "94",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:04:15.430Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:08:28.118Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "108",
+                      "guid": "78771271-78e9-4d41-977e-c35c1d30a749",
+                      "text": "<p>Receive service within 3 days</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "95",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:04:15.430Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:10:14.267Z"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "111",
+                  "guid": "75dd36c9-d1e5-4e6a-ab0f-92d7438f809a",
+                  "heading": "Concerns:",
+                  "Status": "TBD",
+                  "history": [
+                    {
+                      "affectedNodeId": "98",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:15.430Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "Status": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:16:10.435Z"
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "55",
-              "guid": "5664dfee-e3b8-4936-a428-295a362bd0b7",
-              "text": "<table><tbody><tr><td><p>Administrator of Elementary Education</p></td><td><p>Community member</p></td><td><p>High</p></td><td><p>Med</p></td><td><p>More dedicated coaching and teaching hours for kids with special cases</p></td><td><p>Volunteers without minimum educational skills</p><p><br></p><p>Volunteers without a police background check</p></td></tr></tbody></table>"
-            },
-            {
-              "id": "56",
-              "guid": "863bfa18-dd3c-46f2-b8c8-60b43cc5991b",
-              "text": "<table><tbody><tr><td><p>Students</p></td><td><p>Community member</p></td><td><p>High</p></td><td><p>Low</p></td><td><p>More dedicated hours of coaching and teaching</p></td><td><p>TBD</p></td></tr></tbody></table>",
-              "Status": "TBD",
+              "id": "115",
+              "guid": "b2aa20fd-2a35-47e0-82ce-6c41090da959",
+              "heading": "Stakeholder: Daily care workers",
               "history": [
                 {
+                  "affectedNodeId": "89",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:04:27.869Z",
+                  "docId": "ViSc",
+                  "structureAction": "Copy"
+                },
+                {
                   "attributesChanged": {
-                    "Status": null
+                    "heading": "Stakeholder:"
                   },
                   "changedBy": {
                     "company": "a",
                     "email": "a@mgail.com",
                     "name": "Bre"
                   },
-                  "changedOn": "2026-11-09T17:02:43.158Z"
+                  "changedOn": "2026-11-26T18:10:39.353Z"
+                }
+              ],
+              "children": [
+                {
+                  "id": "116",
+                  "guid": "4e3d70c0-8659-4c22-a4b5-81f4f18d2bcb",
+                  "heading": "Role: Community member",
+                  "history": [
+                    {
+                      "affectedNodeId": "90",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:27.869Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": "Role:"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:10:43.430Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "117",
+                  "guid": "77338792-75c5-4108-ac7d-f970f99f286b",
+                  "heading": "Interests: Low",
+                  "history": [
+                    {
+                      "affectedNodeId": "91",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:27.869Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": "Interests: "
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:10:48.674Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "118",
+                  "guid": "3449e25d-e1a9-4bc6-be88-80a819e86313",
+                  "heading": "Influence: Low",
+                  "history": [
+                    {
+                      "affectedNodeId": "92",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:27.869Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": "Influence: "
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:10:50.828Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "119",
+                  "guid": "a60a1bff-8a49-4a28-ba4f-485ca8188467",
+                  "heading": "Needs: ",
+                  "history": [
+                    {
+                      "affectedNodeId": "93",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:27.869Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "120",
+                      "guid": "0fb10a74-4edd-4d85-a2bb-6bb4bc45b308",
+                      "text": "<p>Volunteer support to cover the labor shortage</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "94",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:04:27.869Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:10:58.560Z"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "124",
+                  "guid": "72d09766-a82c-425d-aa3d-abc4c9c6fec9",
+                  "heading": "Concerns:",
+                  "history": [
+                    {
+                      "affectedNodeId": "98",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:27.869Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "57",
-              "guid": "9d97a958-df78-44a9-9838-1ae05746788a",
-              "text": "<table><tbody><tr><td><p>Local businesses</p></td><td><p>Sponsors</p></td><td><p>Med</p></td><td><p>Med</p></td><td><p>Lower crime rate (Mayor expects ~10%)</p><p><br></p><p>A way to offer promotions to volunteers</p></td><td><p>TBD</p></td></tr></tbody></table>",
-              "Status": "TBD",
+              "id": "128",
+              "guid": "866be01d-c9f9-4f0a-ba36-29a9416a1b3d",
+              "heading": "Stakeholder: Administrator of Elementary Education",
               "history": [
                 {
+                  "affectedNodeId": "89",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:04:37.022Z",
+                  "docId": "ViSc",
+                  "structureAction": "Copy"
+                },
+                {
                   "attributesChanged": {
-                    "Status": null
+                    "heading": "Stakeholder:"
                   },
                   "changedBy": {
                     "company": "a",
                     "email": "a@mgail.com",
                     "name": "Bre"
                   },
-                  "changedOn": "2026-11-09T17:02:43.998Z"
+                  "changedOn": "2026-11-26T18:11:19.262Z"
+                }
+              ],
+              "children": [
+                {
+                  "id": "129",
+                  "guid": "ffa51492-b9e5-4036-b732-5d5afd22ccdd",
+                  "heading": "Role: ",
+                  "text": "<p>Community member</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "90",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:37.022Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": "Role:"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:11:23.511Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": "Role: Community member",
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:11:27.839Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "130",
+                  "guid": "c14e7ae0-cde3-4bdb-8d3f-a2b48aa6831a",
+                  "heading": "Interests: ",
+                  "text": "<p>&nbsp;High</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "91",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:37.022Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:11:34.233Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "131",
+                  "guid": "11a6bf5e-2e99-4f6a-ad29-10231fff0e68",
+                  "heading": "Influence: ",
+                  "text": "<p>Med</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "92",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:37.022Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:11:37.011Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "132",
+                  "guid": "7e781606-45f3-4503-b884-06a29763ce52",
+                  "heading": "Needs: ",
+                  "history": [
+                    {
+                      "affectedNodeId": "93",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:37.022Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "133",
+                      "guid": "108be438-6dc5-47ad-bbaf-6b932a1d9267",
+                      "text": "<p>More dedicated coaching and teaching hours for kids with special cases</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "94",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:04:37.022Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:11:44.538Z"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "137",
+                  "guid": "08a36c79-bdfd-42c2-85f9-acc57596b740",
+                  "heading": "Concerns:",
+                  "history": [
+                    {
+                      "affectedNodeId": "98",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:37.022Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "138",
+                      "guid": "4e7eea51-ad4d-4e97-8682-ea63403f242d",
+                      "text": "<p>Volunteers without minimum educational skills</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "99",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:04:37.022Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:11:50.661Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "139",
+                      "guid": "7ede0608-4130-49ba-a13c-49656f971b73",
+                      "text": "<p>Volunteers without a police background check</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "100",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:04:37.022Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:12:01.815Z"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "141",
+              "guid": "78811d88-c3d1-445e-baa2-26fc2fa7dc05",
+              "heading": "Stakeholder: Students",
+              "history": [
+                {
+                  "affectedNodeId": "89",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:04:43.266Z",
+                  "docId": "ViSc",
+                  "structureAction": "Copy"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Stakeholder:"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:12:24.554Z"
+                }
+              ],
+              "children": [
+                {
+                  "id": "142",
+                  "guid": "843dccca-1a80-4957-b3a5-b0823468870d",
+                  "heading": "Role:",
+                  "text": "<p>Client / Community member&nbsp;</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "90",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:43.266Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:12:40.817Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Community member</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:12:48.462Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Client</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:13:02.775Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "143",
+                  "guid": "9504b825-4940-4437-a6ea-481ebf4f17c5",
+                  "heading": "Interests: ",
+                  "text": "<p>High</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "91",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:43.266Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:12:50.459Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "144",
+                  "guid": "6a23155d-a498-457b-a47a-000199368712",
+                  "heading": "Influence: ",
+                  "text": "<p>low</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "92",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:43.266Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:13:08.543Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "145",
+                  "guid": "871770f5-2bda-4bb8-9a36-48f5a0d8dc0c",
+                  "heading": "Needs: ",
+                  "history": [
+                    {
+                      "affectedNodeId": "93",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:43.266Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "146",
+                      "guid": "97ee48c5-524e-4b11-b24b-9e9423bfd514",
+                      "text": "<p>More dedicated hours of coaching and teaching</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "94",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:04:43.266Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:13:14.364Z"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "150",
+                  "guid": "4c301f7c-9e47-4d4f-a9e4-39fe911a9c65",
+                  "heading": "Concerns:",
+                  "history": [
+                    {
+                      "affectedNodeId": "98",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:43.266Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "154",
+              "guid": "daf36cc2-5bb0-4bd2-809b-ee915f28fcae",
+              "heading": "Stakeholder: Local businesses",
+              "history": [
+                {
+                  "affectedNodeId": "89",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:04:51.702Z",
+                  "docId": "ViSc",
+                  "structureAction": "Copy"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Stakeholder:"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:13:42.375Z"
+                }
+              ],
+              "children": [
+                {
+                  "id": "155",
+                  "guid": "334fdfc2-9aa0-4645-a93f-79359dd5b4ad",
+                  "heading": "Role:",
+                  "text": "<p>Sponsors</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "90",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:51.702Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:13:46.760Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "156",
+                  "guid": "7189e82e-0f76-4879-ac1d-16c0f77bf54a",
+                  "heading": "Interests: ",
+                  "text": "<p>Med</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "91",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:51.702Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:13:50.142Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "157",
+                  "guid": "044d8c06-be56-475b-a08d-63e475acfa83",
+                  "heading": "Influence: ",
+                  "text": "<p>Med</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "92",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:51.702Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:13:56.251Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>med</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:14:01.532Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "158",
+                  "guid": "459f5ffc-c85b-4ada-a796-71f23dc69441",
+                  "heading": "Needs: ",
+                  "history": [
+                    {
+                      "affectedNodeId": "93",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:51.702Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:13:52.275Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Med</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:14:04.551Z"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "159",
+                      "guid": "bcd37f7d-e540-41ee-a69a-95c6244c4ecd",
+                      "text": "<p>Lower crime rate (Mayor expects ~10%)</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "94",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:04:51.702Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:14:09.853Z"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "160",
+                      "guid": "56e44333-cd42-4d8d-ba6e-e5f3de88b8d6",
+                      "text": "<p>A way to offer promotions to volunteers</p>",
+                      "history": [
+                        {
+                          "affectedNodeId": "95",
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:04:51.702Z",
+                          "docId": "ViSc",
+                          "structureAction": "Copy"
+                        },
+                        {
+                          "attributesChanged": {
+                            "text": null
+                          },
+                          "changedBy": {
+                            "company": "a",
+                            "email": "a@mgail.com",
+                            "name": "Bre"
+                          },
+                          "changedOn": "2026-11-26T18:14:14.018Z"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "163",
+                  "guid": "544b6da8-0d0e-478b-9378-c5a417e46588",
+                  "heading": "Concerns:",
+                  "history": [
+                    {
+                      "affectedNodeId": "98",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:04:51.702Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    }
+                  ]
                 }
               ]
             }
@@ -580,7 +3284,7 @@
           "id": "58",
           "guid": "55bd19d6-623e-4106-a8e7-bd0b390796a0",
           "heading": "Project Priorities",
-          "text": "<p>Priorities based on what the Mayor said. The interview gave no dates, budget, team size or quality targets, so those are TBD.</p><table><thead><tr><td><p>Dimension</p></td><td><p>Driver<br>&nbsp;(state objective)</p></td><td><p>Constraint<br>&nbsp;(state limits)</p></td><td><p>Degree of Freedom<br>&nbsp;(state allowable range)</p></td></tr></thead></table>",
+          "text": "<p>Some information is not included in this release such as dates, budget, team size, or quality targets, so those will be expanded upon in a future release</p><table><thead><tr></tr></thead></table>",
           "Status": "TBD",
           "history": [
             {
@@ -593,101 +3297,321 @@
                 "name": "Bre"
               },
               "changedOn": "2026-11-09T17:02:46.307Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p>Priorities based on what the Mayor said. The interview gave no dates, budget, team size or quality targets, so those are TBD.</p><table><thead><tr><td><p>Dimension</p></td><td><p>Driver<br>&nbsp;(state objective)</p></td><td><p>Constraint<br>&nbsp;(state limits)</p></td><td><p>Degree of Freedom<br>&nbsp;(state allowable range)</p></td></tr></thead></table>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T18:30:23.024Z"
             }
           ],
           "children": [
             {
-              "id": "59",
-              "guid": "1583e607-7193-4dad-aa63-4edc1c079d00",
-              "text": "<table><tbody><tr><td><p>Schedule</p></td><td><p>Hit year-1 targets: track 60% of senior cases, support 85% of reported cases</p></td><td><p>Depends on the government police check system (in testing, \"next few months\", no date given)</p></td><td><p>TBD: need release dates from the Mayor</p></td></tr></tbody></table>",
-              "Status": "TBD",
+              "id": "167",
+              "guid": "e6b5456a-3fbd-482b-b9dc-4a9ea2f62c62",
+              "heading": "Dimension: Report",
               "history": [
                 {
+                  "affectedNodeId": "58",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:18:00.952Z",
+                  "docId": "ViSc",
+                  "structureAction": "Create"
+                },
+                {
                   "attributesChanged": {
-                    "Status": null
+                    "heading": null
                   },
                   "changedBy": {
                     "company": "a",
                     "email": "a@mgail.com",
                     "name": "Bre"
                   },
-                  "changedOn": "2026-11-09T17:02:47.423Z"
+                  "changedOn": "2026-11-26T18:18:00.952Z"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Dimension: "
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:36:00.074Z"
+                }
+              ],
+              "children": [
+                {
+                  "id": "168",
+                  "guid": "06146f4f-fd08-4f21-bd28-978fe7b60dfa",
+                  "text": "<p>Driver: Schedule</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "167",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:18:17.839Z",
+                      "docId": "ViSc",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:18:17.839Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Driver:&nbsp;</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:21:49.526Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "169",
+                  "guid": "a0c09d63-9302-4a22-aa58-2035297b9a66",
+                  "text": "<p>Constraint:&nbsp;</p><p>Hit year-1 targets: track 60% of senior cases, support 85% of reported cases</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "167",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:18:30.163Z",
+                      "docId": "ViSc",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:18:30.163Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "heading": "Constraint",
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:18:35.707Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Constraint:&nbsp;</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:21:55.396Z"
+                    }
+                  ]
+                },
+                {
+                  "id": "170",
+                  "guid": "e402f6cd-9ba7-4a21-a73c-9eb75cd54c68",
+                  "text": "<p>Degree of Freedom:</p><p>Depends on the government police check system (in testing, \"next few months\", no date given)</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "167",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:18:47.958Z",
+                      "docId": "ViSc",
+                      "structureAction": "Create"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:18:47.958Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Degree of Freedom:</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:22:00.641Z"
+                    }
+                  ]
                 }
               ]
             },
             {
-              "id": "60",
-              "guid": "93a228da-c237-41c3-8ee4-ae52d593616f",
-              "text": "<table><tbody><tr><td><p>Features</p></td><td><p>Daily forecast of next week's needed cases</p><p>Volunteer assignment time cut to 30% (service within 3 days)</p><p>Fewer than 2 volunteer shortages per year</p></td><td><p>Volunteers must pass the police certificate and meet a minimum education level</p></td><td><p>TBD: need to know what can wait for a later release</p></td></tr></tbody></table>",
-              "Status": "TBD",
+              "id": "171",
+              "guid": "7c4ba6f1-99b7-40d6-afde-15be77e331b3",
+              "heading": "Dimension: Features",
               "history": [
                 {
+                  "affectedNodeId": "167",
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:18:55.417Z",
+                  "docId": "ViSc",
+                  "structureAction": "Copy"
+                },
+                {
                   "attributesChanged": {
-                    "Status": null
+                    "heading": "Dimension: "
                   },
                   "changedBy": {
                     "company": "a",
                     "email": "a@mgail.com",
                     "name": "Bre"
                   },
-                  "changedOn": "2026-11-09T17:02:49.494Z"
+                  "changedOn": "2026-11-26T18:20:56.606Z"
                 }
-              ]
-            },
-            {
-              "id": "61",
-              "guid": "8cc8d3b5-30cc-459d-a22f-e3f160a2ca27",
-              "text": "<table><tbody><tr><td><p>Quality</p></td><td><p>TBD: need quality/acceptance targets</p></td><td><p>TBD</p></td><td><p>TBD</p></td></tr></tbody></table>",
-              "Status": "TBD",
-              "history": [
+              ],
+              "children": [
                 {
-                  "attributesChanged": {
-                    "Status": null
-                  },
-                  "changedBy": {
-                    "company": "a",
-                    "email": "a@mgail.com",
-                    "name": "Bre"
-                  },
-                  "changedOn": "2026-11-09T17:02:50.224Z"
-                }
-              ]
-            },
-            {
-              "id": "62",
-              "guid": "b1c804c7-1684-4aa3-a825-31d0c70edd07",
-              "text": "<table><tbody><tr><td><p>Staff</p></td><td><p>TBD: need team size and roles</p></td><td><p>TBD</p></td><td><p>TBD</p></td></tr></tbody></table>",
-              "Status": "TBD",
-              "history": [
+                  "id": "172",
+                  "guid": "248bd27f-4041-472c-ab96-bf16d6580e96",
+                  "text": "<p>Driver:&nbsp;</p><p>Daily forecast of next week's needed cases</p><p>Volunteer assignment time cut to 30% (service within 3 days)</p><p>Fewer than 2 volunteer shortages per year</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "168",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:18:55.417Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Driver:&nbsp;</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:21:08.909Z"
+                    }
+                  ]
+                },
                 {
-                  "attributesChanged": {
-                    "Status": null
-                  },
-                  "changedBy": {
-                    "company": "a",
-                    "email": "a@mgail.com",
-                    "name": "Bre"
-                  },
-                  "changedOn": "2026-11-09T17:02:50.911Z"
-                }
-              ]
-            },
-            {
-              "id": "63",
-              "guid": "4a0bd081-c5d2-4217-bdda-c4f4a34a6b73",
-              "text": "<table><tbody><tr><td><p>Cost</p></td><td><p>TBD: need budget and who approves overruns</p></td><td><p>TBD</p></td><td><p>TBD</p></td></tr></tbody></table>",
-              "Status": "TBD",
-              "history": [
+                  "id": "173",
+                  "guid": "b89ab91e-d44c-4422-812a-2a25bd3d3ce5",
+                  "text": "<p>Constraint:&nbsp;</p><p>Volunteers must pass the police certificate and meet a minimum education level</p>",
+                  "history": [
+                    {
+                      "affectedNodeId": "169",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:18:55.417Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Constraint:&nbsp;</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:21:20.284Z"
+                    }
+                  ]
+                },
                 {
-                  "attributesChanged": {
-                    "Status": null
-                  },
-                  "changedBy": {
-                    "company": "a",
-                    "email": "a@mgail.com",
-                    "name": "Bre"
-                  },
-                  "changedOn": "2026-11-09T17:02:51.466Z"
+                  "id": "174",
+                  "guid": "f764ca4e-438b-48cb-88c0-0dc8939370b2",
+                  "text": "<p>Degree of Freedom: need to know what can wait for a later release (TBD)</p>",
+                  "Status": "TBD",
+                  "history": [
+                    {
+                      "affectedNodeId": "170",
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:18:55.417Z",
+                      "docId": "ViSc",
+                      "structureAction": "Copy"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Degree of Freedom:</p>"
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:21:33.189Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "Status": null
+                      },
+                      "changedBy": {
+                        "company": "a",
+                        "email": "a@mgail.com",
+                        "name": "Bre"
+                      },
+                      "changedOn": "2026-11-26T18:21:35.117Z"
+                    }
+                  ]
                 }
               ]
             }
@@ -701,7 +3625,7 @@
             {
               "id": "65",
               "guid": "da1220f3-5ca7-487a-a363-a2f9aec69d17",
-              "heading": "Training and process changes. The manual assignment process gets replaced. TBD: who needs training and what the new process looks like.",
+              "text": "<p>Training and process changes. The manual assignment process gets replaced. TBD: who needs training and what the new process looks like.</p>",
               "Status": "TBD",
               "history": [
                 {
@@ -714,13 +3638,25 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-09T17:02:53.364Z"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Training and process changes. The manual assignment process gets replaced. TBD: who needs training and what the new process looks like.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:17:04.501Z"
                 }
               ]
             },
             {
               "id": "66",
               "guid": "9713f311-c1db-4719-b316-37826b12c12e",
-              "heading": "Data migration. TBD: need to know what volunteer and case records exist today and what format they're in.",
+              "text": "<p>Data migration. TBD: need to know what volunteer and case records exist today and what format they're in.</p>",
               "Status": "TBD",
               "history": [
                 {
@@ -733,18 +3669,54 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-09T17:02:54.071Z"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Data migration. TBD: need to know what volunteer and case records exist today and what format they're in."
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:17:07.797Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:17:09.121Z"
                 }
               ]
             },
             {
               "id": "67",
               "guid": "3a4cdc09-3fa4-427a-871a-6e04ca184e0f",
-              "heading": "Integration. Needs to connect to the government police certificate system (Checks will only take 48-hours once live). Until then, checks stay manual at around 10 working days."
+              "text": "<p>Integration. Needs to connect to the government police certificate system (Checks will only take 48-hours once live). Until then, checks stay manual at around 10 working days.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "heading": "Integration. Needs to connect to the government police certificate system (Checks will only take 48-hours once live). Until then, checks stay manual at around 10 working days.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:17:11.691Z"
+                }
+              ]
             },
             {
               "id": "68",
               "guid": "8b10b7e3-edf6-415d-a9e2-caedde04907d",
-              "heading": "Capacity. City estimate is 10K to 15K senior cases. Tracking 60% in year 1 means roughly 6,000 to 9,000 cases. TBD: expected number of volunteers.",
+              "text": "<p>Capacity. City estimate is 10K to 15K senior cases. Tracking 60% in year 1 means roughly 6,000 to 9,000 cases. TBD: expected number of volunteers.</p>",
               "Status": "TBD",
               "history": [
                 {
@@ -757,13 +3729,25 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-09T17:02:56.573Z"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Capacity. City estimate is 10K to 15K senior cases. Tracking 60% in year 1 means roughly 6,000 to 9,000 cases. TBD: expected number of volunteers.",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:17:15.797Z"
                 }
               ]
             },
             {
               "id": "69",
               "guid": "2183ef1e-7321-4be7-94f0-e3fdb1b73f2e",
-              "heading": "Users and access. Everyone using it is in the one city, so no multi-region setup is expected. TBD: how people will access it",
+              "text": "<p>Users and access. Everyone using it is in the one city, so no multi-region setup is expected. TBD: how people will access it</p>",
               "Status": "TBD",
               "history": [
                 {
@@ -776,6 +3760,18 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-09T17:02:57.715Z"
+                },
+                {
+                  "attributesChanged": {
+                    "heading": "Users and access. Everyone using it is in the one city, so no multi-region setup is expected. TBD: how people will access it",
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T18:17:20.622Z"
                 }
               ]
             }

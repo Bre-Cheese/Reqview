@@ -9,7 +9,7 @@
     "email": "a@mgail.com",
     "company": "a"
   },
-  "lastChangedOn": "2026-11-26T17:29:09.182Z",
+  "lastChangedOn": "2026-11-26T17:43:57.974Z",
   "lastChangedBy": {
     "name": "Bre",
     "email": "a@mgail.com",
@@ -4462,6 +4462,12 @@
               "links": {
                 "derivation": [
                   "URD-23"
+                ],
+                "reference": [
+                  "URD-26",
+                  "URD-27",
+                  "URD-28",
+                  "URD-29"
                 ]
               },
               "attachments": [
@@ -4503,6 +4509,23 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-26",
+                      "URD-27",
+                      "URD-28",
+                      "URD-29"
+                    ],
+                    "type": "reference"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:43:57.974Z"
                 }
               ]
             }
@@ -6832,6 +6855,7 @@
               "guid": "690aef82-7882-4548-95cc-aff0f3081922",
               "text": "<p><em><span style=\"color:black;\">&lt;If your application will generate any reports, identify them here and describe their characteristics. If a report must conform to a specific predefined layout you can specify that here as a constraint, perhaps with an example. Otherwise, focus on the logical descriptions of the report content, sort sequence, totaling levels, and so forth, deferring the detailed report layout to the design stage.&gt;</span></em></p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
+              "TBD": "TBD",
               "history": [
                 {
                   "affectedNodeId": "58",
@@ -6854,6 +6878,17 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "TBD": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:30:31.223Z"
                 }
               ]
             }
@@ -6892,7 +6927,7 @@
             {
               "id": "61",
               "guid": "402bd8a2-7f88-4fea-98cf-238d8ef728da",
-              "text": "<p><em><span style=\"color:black;\">&lt;If relevant, describe how data is acquired and maintained. State any requirements regarding the need to protect the integrity of the system's data. Identify any specific techniques that are necessary, such as backups, checkpointing, mirroring, or data accuracy verification. State policies the system must enforce for either retaining or disposing of data, including temporary data, metadata, residual data (such as deleted records), cached data, local copies, archives, and interim backups.&gt;</span></em></p>",
+              "text": "<p><em><span style=\"color:black;\">Data Aquisition, Integrity, Retention, and Disposal is outside of the scope for this release</span></em></p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
               "history": [
                 {
@@ -6916,6 +6951,17 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p><em><span style=\"color:black;\">&lt;If relevant, describe how data is acquired and maintained. State any requirements regarding the need to protect the integrity of the system's data. Identify any specific techniques that are necessary, such as backups, checkpointing, mirroring, or data accuracy verification. State policies the system must enforce for either retaining or disposing of data, including temporary data, metadata, residual data (such as deleted records), cached data, local copies, archives, and interim backups.&gt;</span></em></p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:31:49.508Z"
                 }
               ]
             }
@@ -6956,7 +7002,7 @@
         {
           "id": "63",
           "guid": "1696037c-06b4-442d-9971-c9a2054b27f2",
-          "text": "<p><em><span style=\"color:black;\">&lt;This section provides information to ensure that the system will communicate properly with users and with external hardware or software elements.&gt;</span></em></p>",
+          "text": "<p><em><span style=\"color:black;\">This release does not consider External Hardware or software elements</span></em></p>",
           "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
           "history": [
             {
@@ -6980,6 +7026,17 @@
                 "name": "Bre"
               },
               "changedOn": "2026-11-10T21:47:26.906Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p><em><span style=\"color:black;\">&lt;This section provides information to ensure that the system will communicate properly with users and with external hardware or software elements.&gt;</span></em></p>"
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T17:32:54.560Z"
             }
           ]
         },
@@ -7205,7 +7262,7 @@
             {
               "id": "67",
               "guid": "b2cdb1f8-3471-403b-a8b6-383537414cd0",
-              "text": "<p><em><span style=\"color:black;\">&lt;Describe the connections between this product and other software components (identified by name and version), including other applications, databases, operating systems, tools, libraries, websites, and integrated commercial components. State the purpose, formats, and contents of the messages, data, and control values exchanged between the software components. Specify the mappings of input and output data between the systems and any translations that need to be made for the data to get from one system to the other. Describe the services needed by or from external software components and the nature of the intercomponent communications. Identify data that will be exchanged between or shared across software components. Specify nonfunctional requirements affecting the interface, such as service levels for responses times and frequencies, or security controls and restrictions.&gt;</span></em></p>",
+              "text": "<p><em><span style=\"color:black;\">The only external software interface to be considered is the Police Background Check system. This service is not yet available as of the time of this release, so the requirements to interface are unknown.</span></em></p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
               "history": [
                 {
@@ -7229,6 +7286,28 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p><em><span style=\"color:black;\">&lt;Describe the connections between this product and other software components (identified by name and version), including other applications, databases, operating systems, tools, libraries, websites, and integrated commercial components. State the purpose, formats, and contents of the messages, data, and control values exchanged between the software components. Specify the mappings of input and output data between the systems and any translations that need to be made for the data to get from one system to the other. Describe the services needed by or from external software components and the nature of the intercomponent communications. Identify data that will be exchanged between or shared across software components. Specify nonfunctional requirements affecting the interface, such as service levels for responses times and frequencies, or security controls and restrictions.&gt;</span></em></p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:36:11.524Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p><em><span style=\"color:black;\">&lt;Describe the connections between this product and other software components (identified by name and version), including other applications, databases, operating systems, tools, libraries, websites, and integrated commercial components. State the purpose, formats, and contents of the messages, data, and control values exchanged between the software components. Specify the mappings of input and output data between the systems and any translations that need to be made for the data to get from one system to the other. Describe the services needed by or from external software components and the nature of the intercomponent communications. Identify data that will be exchanged between or shared across software components. Specify nonfunctional requirements affecting the interface, such as service levels for responses times and frequencies, or security controls and restrictions.&gt;</span></em></p><p><br></p><p><em><span style=\"color:black;\">The only external software interface to be considered is the Police Background Check system. This service is not yet available as of the time of this release, so the requirements to interface are unknown.</span></em></p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:36:16.968Z"
                 }
               ]
             }
@@ -7267,7 +7346,7 @@
             {
               "id": "69",
               "guid": "81a369a0-1263-4b7d-aac2-5c64b2ef8e44",
-              "text": "<p><em><span style=\"color:black;\">&lt;Describe the characteristics of each interface between the software and hardware (if any) components of the system. This description might include the supported device types, the data and control interactions between the software and the hardware, and the communication protocols to be used. List the inputs and outputs, their formats, their valid values or ranges, and any timing issues developers need to be aware of. If this information is extensive, consider creating a separate interface specification document.&gt;</span></em></p>",
+              "text": "<p>The Interface between hardware and software is not within the scope of this release as information about specific hardware requirments has not been provided.</p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
               "history": [
                 {
@@ -7291,6 +7370,28 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p><em><span style=\"color:black;\">&lt;Describe the characteristics of each interface between the software and hardware (if any) components of the system. This description might include the supported device types, the data and control interactions between the software and the hardware, and the communication protocols to be used. List the inputs and outputs, their formats, their valid values or ranges, and any timing issues developers need to be aware of. If this information is extensive, consider creating a separate interface specification document.&gt;</span></em></p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:37:29.860Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p><em><span style=\"color:black;\">&lt;Describe the characteristics of each interface between the software and hardware (if any) components of the system. This description might include the supported device types, the data and control interactions between the software and the hardware, and the communication protocols to be used. List the inputs and outputs, their formats, their valid values or ranges, and any timing issues developers need to be aware of. If this information is extensive, consider creating a separate interface specification document.&gt;</span></em></p><p>The Interface between hardware and software is not within the scope of this release as information about specific hardware requirments has not been provided.</p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:37:34.480Z"
                 }
               ]
             }
@@ -7329,7 +7430,7 @@
             {
               "id": "71",
               "guid": "fac1d70d-5436-47cc-830c-671d794eba8d",
-              "text": "<p><em><span style=\"color:black;\">&lt;State the requirements for any communication functions the product will use, including e-mail, Web browser, network protocols, and electronic forms. Define any pertinent message formatting. Specify communication security or encryption issues, data transfer rates, handshaking, and synchronization mechanisms. State any constraints around these interfaces, such as whether e-mail attachments are acceptable or not.&gt;</span></em></p>",
+              "text": "<p><em><span style=\"color:black;\">The method of delivering reports, assignments, notifications, requests outside of the software has not been determined at time of current release.</span></em></p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
               "history": [
                 {
@@ -7353,6 +7454,17 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p><em><span style=\"color:black;\">&lt;State the requirements for any communication functions the product will use, including e-mail, Web browser, network protocols, and electronic forms. Define any pertinent message formatting. Specify communication security or encryption issues, data transfer rates, handshaking, and synchronization mechanisms. State any constraints around these interfaces, such as whether e-mail attachments are acceptable or not.&gt;</span></em></p>"
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:41:45.959Z"
                 }
               ]
             }
@@ -7425,6 +7537,7 @@
               "guid": "42e11e79-8cc1-43b3-ae1a-c2abeee0f748",
               "text": "<p><em><span style=\"color:black;\">&lt;Specify any requirements regarding characteristics that will make the software appear to be “user-friendly.” Usability encompasses ease of use, ease of learning; memorability; error avoidance, handling, and recovery; efficiency of interactions; accessibility; and ergonomics. Sometimes these can conflict with each other, as with ease of use over ease of learning. Indicate any user interface design standards or guidelines to which the application must conform.&gt;</span></em></p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
+              "TBD": "TBD",
               "history": [
                 {
                   "affectedNodeId": "73",
@@ -7447,6 +7560,17 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "TBD": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:42:05.556Z"
                 }
               ]
             }
@@ -7487,6 +7611,7 @@
               "guid": "af102d78-7692-4e00-b250-410f54e6acc2",
               "text": "<p><em><span style=\"color:black;\">&lt;State specific performance requirements for various system operations. If different functional requirements or features have different performance requirements, it's appropriate to specify those performance goals right with the corresponding functional requirements, rather than collecting them in this section.&gt;</span></em></p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
+              "TBD": "TBD",
               "history": [
                 {
                   "affectedNodeId": "75",
@@ -7509,6 +7634,17 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "TBD": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:42:06.170Z"
                 }
               ]
             }
@@ -7549,6 +7685,7 @@
               "guid": "19439fcd-1a29-48ae-bc4e-ef5d175e329c",
               "text": "<p><em><span style=\"color:black;\">&lt;Specify any requirements regarding security or privacy issues that restrict access to or use of the product. These could refer to physical, data, or software security. Security requirements often originate in business rules, so identify any security or privacy policies or regulations to which the product must conform. If these are documented in a business rules repository, just refer to them.&gt;</span></em></p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
+              "TBD": "TBD",
               "history": [
                 {
                   "affectedNodeId": "77",
@@ -7571,6 +7708,17 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "TBD": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:42:09.325Z"
                 }
               ]
             }
@@ -7611,6 +7759,7 @@
               "guid": "d5fbb384-2858-48a4-bc11-66bddfaf3da8",
               "text": "<p><em><span style=\"color:black;\">&lt;Specify requirements that are concerned with possible loss, damage, or harm that could result from use of the product. Define any safeguards or actions that must be taken, as well as potentially dangerous actions that must be prevented. Identify any safety certifications, policies, or regulations to which the product must conform.&gt;</span></em></p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
+              "TBD": "TBD",
               "history": [
                 {
                   "affectedNodeId": "79",
@@ -7633,6 +7782,17 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "TBD": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:42:11.994Z"
                 }
               ]
             }
@@ -7673,6 +7833,7 @@
               "guid": "febcb805-7fc3-4f64-9ee9-3a6ed011d501",
               "text": "<p><em><span style=\"color:black;\">&lt;Create a separate section in the SRS for each additional product quality attribute to describe characteristics that will be important to either customers or developers. Possibilities include availability, efficiency, installability, integrity, interoperability, modifiability, portability, reliability, reusability, robustness, scalability, and verifiability. Write these to be specific, quantitative, and verifiable. Clarify the relative priorities for various attributes, such as security over performance.&gt;</span></em></p>",
               "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
+              "TBD": "TBD",
               "history": [
                 {
                   "affectedNodeId": "81",
@@ -7695,6 +7856,17 @@
                     "name": "Bre"
                   },
                   "changedOn": "2026-11-10T21:47:26.906Z"
+                },
+                {
+                  "attributesChanged": {
+                    "TBD": null
+                  },
+                  "changedBy": {
+                    "company": "a",
+                    "email": "a@mgail.com",
+                    "name": "Bre"
+                  },
+                  "changedOn": "2026-11-26T17:42:12.572Z"
                 }
               ]
             }
@@ -7883,6 +8055,7 @@
           "guid": "e177fc10-d201-4b61-8fc3-0d39e1421164",
           "text": "<p><em><span style=\"color:black;\">&lt;Define any specialized terms that a reader needs to know to understand the SRS, including acronyms and abbreviations. Spell out each acronym and provide its definition. Consider building a reusable enterprise-level glossary that spans multiple projects and incorporating by reference any terms that pertain to this project.&gt;</span></em></p>",
           "ReqIFObjectType": "_5b4a2d11-3c96-4d5a-9c21-63ba951a4295",
+          "TBD": "TBD",
           "history": [
             {
               "affectedNodeId": "87",
@@ -7905,6 +8078,17 @@
                 "name": "Bre"
               },
               "changedOn": "2026-11-10T21:47:26.906Z"
+            },
+            {
+              "attributesChanged": {
+                "TBD": null
+              },
+              "changedBy": {
+                "company": "a",
+                "email": "a@mgail.com",
+                "name": "Bre"
+              },
+              "changedOn": "2026-11-26T17:42:23.288Z"
             }
           ]
         }

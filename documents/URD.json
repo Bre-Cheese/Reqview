@@ -9,7 +9,7 @@
     "email": "a@mgail.com",
     "company": "a"
   },
-  "lastChangedOn": "2026-11-26T20:14:20.188Z",
+  "lastChangedOn": "2026-11-26T20:16:16.841Z",
   "lastChangedBy": {
     "name": "Bre Mayall",
     "email": "t00756235@mytru.ca",
@@ -7589,6 +7589,11 @@
               "id": "221",
               "guid": "8472a814-dca8-49d6-8865-a2aec5d2c774",
               "text": "<p>Assumed detail: Users should be able to finish basic tasks in under 10 clicks.</p>",
+              "links": {
+                "derivation": [
+                  "URD-229"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "73",
@@ -7622,6 +7627,20 @@
                     "name": "Bre Mayall"
                   },
                   "changedOn": "2026-11-26T19:55:59.004Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-229"
+                    ],
+                    "type": "derivation"
+                  },
+                  "changedBy": {
+                    "company": "",
+                    "email": "t00756235@mytru.ca",
+                    "name": "Bre Mayall"
+                  },
+                  "changedOn": "2026-11-26T20:15:55.472Z"
                 }
               ],
               "children": [
@@ -7660,6 +7679,11 @@
               "id": "222",
               "guid": "d652546d-be00-424d-b5bd-b646eb655108",
               "text": "<p>Assumed detail: The mean number of volunteers should be able to create their profile in under 30 minutes.</p>",
+              "links": {
+                "derivation": [
+                  "URD-230"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "73",
@@ -7693,13 +7717,27 @@
                     "name": "Bre Mayall"
                   },
                   "changedOn": "2026-11-26T19:56:19.937Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-230"
+                    ],
+                    "type": "derivation"
+                  },
+                  "changedBy": {
+                    "company": "",
+                    "email": "t00756235@mytru.ca",
+                    "name": "Bre Mayall"
+                  },
+                  "changedOn": "2026-11-26T20:16:10.316Z"
                 }
               ],
               "children": [
                 {
                   "id": "230",
                   "guid": "616a5bff-3637-4833-9147-a0237317682e",
-                  "text": "<p>Conversation:</p><p><br>“Based on my experience, I believe that the most important thing is that volunteers need to find an easy and simple application that encourages them to use it.\"<br><br></p><p><br></p>",
+                  "text": "<p>Conversation:<br>“Based on my experience, I believe that the most important thing is that volunteers need to find an easy and simple application that encourages them to use it.\"</p>",
                   "history": [
                     {
                       "affectedNodeId": "222",
@@ -7722,6 +7760,17 @@
                         "name": "Bre Mayall"
                       },
                       "changedOn": "2026-11-26T19:59:06.969Z"
+                    },
+                    {
+                      "attributesChanged": {
+                        "text": "<p>Conversation:</p><p><br>“Based on my experience, I believe that the most important thing is that volunteers need to find an easy and simple application that encourages them to use it.\"<br><br></p><p><br></p>"
+                      },
+                      "changedBy": {
+                        "company": "",
+                        "email": "t00756235@mytru.ca",
+                        "name": "Bre Mayall"
+                      },
+                      "changedOn": "2026-11-26T20:16:16.841Z"
                     }
                   ]
                 }
